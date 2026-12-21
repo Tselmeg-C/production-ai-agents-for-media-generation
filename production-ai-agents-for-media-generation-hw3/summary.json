@@ -1,7 +1,7 @@
 {
   "records": 200,
   "completed_records": 200,
-  "outcome": "All 200 illustrations drawn in 8 groups of 25 on preemptible H100 Spot Jobs, one at a time. Group 03 was interrupted (cancelled after 6 listed pictures, 13 saved) and its 12 remaining orders were drawn by a replacement Job. No budget, deadline or pass-rate limit stopped the run. The judge review is NOT done: the Token Factory key in Homework 2 .env returned 401, so accepted_illustrations and reviewed_illustrations are null. Group 02's cancel came too late: it finished all 25 pictures and was counted as complete. A mistaken zero-order resume (cancelled) and a too-large resume for group 02 were also submitted; they add to cost and to peak concurrency.",
+  "outcome": "All 200 illustrations drawn in 8 groups of 25 on preemptible H100 Spot Jobs, one at a time. Group 03 was interrupted (cancelled after 6 listed pictures, 13 saved); its 12 remaining orders were drawn by a replacement Job with 0 redraws. No budget, deadline or time limit was hit. The judge reviewed all 200 with the storybook brief: 1 PASS, 199 RETRY (0.5%). This is below the 40% minimum pass rate I set before launch, so under my own rule the run would have stopped at the first checkpoint. Cause: the brief requires a child using the gift, but the prompts say 'no people, no faces', so the pictures show the gift and no child. Group 02 finished all 25 pictures before its cancel took effect and was counted as complete. A mistaken resume (all 25 orders, cancelled) and a zero-order resume (cancelled) ran too and count in cost and peak concurrency.",
   "job_ids": [
     "aijob-e00zcr49erxnfgshgx",
     "aijob-e00phecer0zfv5b5q9",
@@ -17,9 +17,9 @@
   ],
   "peak_parallel_jobs": 2,
   "actual_wall_min": 82.4,
-  "total_cost_usd": 0.97,
-  "accepted_illustrations": null,
-  "reviewed_illustrations": null,
+  "total_cost_usd": 0.99,
+  "accepted_illustrations": 1,
+  "reviewed_illustrations": 200,
   "completed_before_interruption": [
     "k51",
     "k52",

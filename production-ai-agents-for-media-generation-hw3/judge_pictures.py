@@ -27,6 +27,9 @@ sys.path.insert(0, str(COURSE / "03-batch-media-generation-at-scale" / "code"))
 os.environ["NEBIUS_API_KEY"] = dotenv_values(HW2 / ".env")["NEBIUS_API_KEY"]
 
 import module2  # noqa: E402
+# The Module 2 code/.env holds a placeholder key that the helper would read first; use the
+# key from this homework's environment instead.
+module2.MODULE2_CODE = Path("/nonexistent-module2-code")
 from batch_costs import validate_png  # noqa: E402  (course validator for the worker's PNG)
 
 AWS = os.path.expanduser("~/.local/bin/aws")
@@ -43,6 +46,27 @@ def storybook_brief(order: dict) -> str:
         f"Must show: a child using this gift: {order['wishlist']}.\n"
         "Must not show: lettering or logos."
     )
+
+
+def judge_agent():
+    """The Module 2 judge without a system message: Token Factory's Gemma rejects system roles
+    ("Conversation roles must alternate"), so the instructions travel in the user message instead."""
+    from pydantic_ai import Agent
+    from pydantic_ai.output import PromptedOutput
+
+    response_format = {
+        "type": "json_schema",
+        "json_schema": {"name": "review", "schema": module2.Review.model_json_schema()},
+    }
+    return Agent(
+        module2.judge_model(),
+        output_type=PromptedOutput(module2.Review),
+        model_settings={"temperature": 0, "extra_body": {"response_format": response_format}},
+    )
+
+
+def review_brief(order: dict) -> str:
+    return module2.INSTRUCTIONS + "\n\n" + storybook_brief(order)
 
 
 def fetch_missing(order_ids_by_group: dict[str, list[str]]) -> None:
@@ -74,7 +98,7 @@ async def main() -> None:
     fetch_missing(by_group)
 
     await module2.check_judge_account()
-    judge = module2.live_judge()
+    judge = judge_agent()
     traces = module2.TRACES / RUN_TAG
     sem = asyncio.Semaphore(8)
     reviews_file = HW3 / "reviews.json"
@@ -88,7 +112,7 @@ async def main() -> None:
                 validate_png(data)
             except (OSError, ValueError) as error:
                 return order["id"], {"verdict": "INVALID", "reasons": [str(error)], "tokens_in": 0, "tokens_out": 0}
-            verdict = await module2.review_once(judge, storybook_brief(order), data, traces / f"{order['id']}.jsonl")
+            verdict = await module2.review_once(judge, review_brief(order), data, traces / f"{order['id']}.jsonl")
             return order["id"], verdict
 
     tasks = [review(order) for order in orders]

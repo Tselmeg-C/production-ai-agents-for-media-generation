@@ -1,0 +1,1897 @@
+{
+  "k50": {
+    "verdict": "RETRY",
+    "reasons": [
+      "The prompt requires a child using the sleeping bag, but the illustration does not show a child."
+    ],
+    "fix": "Revise the prompt to include a child interacting with the sleeping bag, for example, 'A child happily nestled inside a glowing sleeping bag under a starry night sky.'",
+    "tokens_in": 560,
+    "tokens_out": 70
+  },
+  "k182": {
+    "verdict": "RETRY",
+    "reasons": [
+      "The prompt specifically requests a child using the building blocks, which is not present in the image.",
+      "There is a signature in the bottom right corner of the image."
+    ],
+    "fix": "Revise the prompt to explicitly state 'a child playing with a box of building blocks' and add 'no signatures' to the 'Must not show' list.",
+    "tokens_in": 564,
+    "tokens_out": 84
+  },
+  "k76": {
+    "verdict": "RETRY",
+    "reasons": [
+      "The prompt specifically requests a child using the paint set, which is not present in the illustration.",
+      "There is a signature in the bottom right corner, violating the 'Must not show' requirement."
+    ],
+    "fix": "Revise the prompt to explicitly include a child actively using the paint set. Remove the instruction to avoid signatures or logos, or ensure the image generation process adheres to this constraint.",
+    "tokens_in": 560,
+    "tokens_out": 92
+  },
+  "k129": {
+    "verdict": "RETRY",
+    "reasons": [
+      "The prompt specifically requests a child using the craft kit, which is not present in the image.",
+      "The prompt requests a craft kit as the hero object, but the image features an open book instead."
+    ],
+    "fix": "Revise the prompt to explicitly state 'a child happily using a glowing craft kit under a starry night sky, surrounded by a decorated Christmas tree, wrapped presents, and twinkling lights.' Ensure the craft kit is the focal point and no lettering or logos are present.",
+    "tokens_in": 560,
+    "tokens_out": 110
+  },
+  "k156": {
+    "verdict": "RETRY",
+    "reasons": [
+      "The illustration does not show a child using the basketball.",
+      "The illustration contains a signature in the bottom right corner."
+    ],
+    "fix": "Revise the prompt to explicitly request a child playing with the basketball. Add 'no signatures' to the 'Must not show' list.",
+    "tokens_in": 558,
+    "tokens_out": 69
+  },
+  "k130": {
+    "verdict": "RETRY",
+    "reasons": [
+      "The prompt requests a child using the tiara, but the illustration shows a tiara on top of an open book.",
+      "The illustration includes a signature, which the prompt specifically states must not be shown."
+    ],
+    "fix": "Revise the prompt to explicitly state 'a child wearing a sparkly tiara in a Christmas scene with a tree and presents'. Also, add 'no signatures' to the 'Must not show' list.",
+    "tokens_in": 562,
+    "tokens_out": 100
+  },
+  "k24": {
+    "verdict": "RETRY",
+    "reasons": [
+      "The prompt requires a child using the gift (stuffed fox), but the illustration only shows the fox itself.",
+      "There is a signature in the bottom right corner, violating the 'Must not show' requirement."
+    ],
+    "fix": "Revise the prompt to explicitly include a child interacting with the stuffed fox, for example: 'A child happily holding and hugging a glowing stuffed fox under a starry night sky...' Also, add 'no signatures' to the 'Must not show' list.",
+    "tokens_in": 560,
+    "tokens_out": 111
+  },
+  "k51": {
+    "verdict": "RETRY",
+    "reasons": [
+      "The illustration does not show a child using the telescope, as required by the 'Must show' criteria."
+    ],
+    "fix": "Revise the prompt to explicitly include a child looking through or interacting with the telescope. For example: 'Storybook scene: A magical Christmas storybook illustration, centered composition. The hero object: a telescope, glowing softly, placed on snow under a starry night sky. A child is looking through the telescope, gazing at the stars. Around it: a small decorated Christmas tree, wrapped presents, twinkling lights, gentle falling snow. Warm, vibrant colors, whimsical children's-book art style. No faces, no text, no letters, no signatures, no logos, no brand names, no characters other than the child.'",
+    "tokens_in": 558,
+    "tokens_out": 165
+  },
+  "k157": {
+    "verdict": "RETRY",
+    "reasons": [
+      "The prompt specifically requests a child using the xylophone, which is not present in the illustration.",
+      "There is a signature in the bottom right corner, violating the 'Must not show' requirement."
+    ],
+    "fix": "Revise the prompt to explicitly state 'a child playing the xylophone' and add 'no signatures' to the 'Must not show' list.",
+    "tokens_in": 562,
+    "tokens_out": 87
+  },
+  "k104": {
+    "verdict": "RETRY",
+    "reasons": [
+      "The prompt specifically requests a child using the toy piano, which is not present in the illustration.",
+      "The illustration shows a grand piano, not a toy piano."
+    ],
+    "fix": "Revise the prompt to explicitly state 'a child playing a toy piano' and specify 'toy piano' instead of 'piano' to ensure the correct instrument is generated.",
+    "tokens_in": 560,
+    "tokens_out": 84
+  },
+  "k103": {
+    "verdict": "RETRY",
+    "reasons": [
+      "The illustration does not show a child using the play tent, as required by the 'Must show' criteria."
+    ],
+    "fix": "Revise the prompt to explicitly include a child interacting with the play tent, for example: 'Storybook scene: A magical Christmas storybook illustration, centered composition. The hero object: a play tent, glowing softly, placed on snow under a starry night sky. A child is happily playing inside the tent. Around it: a small decorated Christmas tree, wrapped presents, twinkling lights, gentle falling snow. Warm, vibrant colors, whimsical children's-book art style. No faces, no text, no letters, no signatures, no logos, no brand names, no other characters.'",
+    "tokens_in": 560,
+    "tokens_out": 158
+  },
+  "k23": {
+    "verdict": "RETRY",
+    "reasons": [
+      "The illustration does not show a child using the flashlight.",
+      "The prompt specifically requests a child using the gift (flashlight)."
+    ],
+    "fix": "Revise the prompt to explicitly include a child holding and using the flashlight, for example: 'Storybook scene: A magical Christmas storybook illustration, centered composition. The hero object: a child holding and using a flashlight, glowing softly, placed on snow under a starry night sky. Around it: a small decorated Christmas tree, wrapped presents, twinkling lights, gentle falling snow. Warm, vibrant colors, whimsical children's-book art style. No people other than the child, no faces other than the child's, no text, no letters, no signatures, no logos, no brand names, no characters.'",
+    "tokens_in": 558,
+    "tokens_out": 168
+  },
+  "k52": {
+    "verdict": "RETRY",
+    "reasons": [
+      "The prompt requires a child using the sleeping bag, but the illustration does not show a child."
+    ],
+    "fix": "Revise the prompt to include a child interacting with the sleeping bag, for example, 'A child happily nestled inside a glowing sleeping bag under a starry night sky.'",
+    "tokens_in": 560,
+    "tokens_out": 70
+  },
+  "k77": {
+    "verdict": "RETRY",
+    "reasons": [
+      "The illustration does not show a child using the dollhouse, as required by the 'Must show' criteria."
+    ],
+    "fix": "Revise the prompt to explicitly include a child interacting with the dollhouse. For example: 'Storybook scene: A magical Christmas storybook illustration, centered composition. The hero object: a dollhouse, glowing softly, placed on snow under a starry night sky. A child is happily playing with the dollhouse. Around it: a small decorated Christmas tree, wrapped presents, twinkling lights, gentle falling snow. Warm, vibrant colors, whimsical children's-book art style. No faces, no text, no letters, no signatures, no logos, no brand names, no other characters.'",
+    "tokens_in": 560,
+    "tokens_out": 159
+  },
+  "k131": {
+    "verdict": "RETRY",
+    "reasons": [
+      "The prompt requires a child using the train track set, but the illustration does not show a child."
+    ],
+    "fix": "Add 'a child playing with the train track set' to the prompt.",
+    "tokens_in": 564,
+    "tokens_out": 53
+  },
+  "k158": {
+    "verdict": "RETRY",
+    "reasons": [
+      "The prompt requires a child using the helicopter, but the illustration does not show a child."
+    ],
+    "fix": "Add 'a child operating the remote control' or 'a child flying the helicopter' to the prompt.",
+    "tokens_in": 564,
+    "tokens_out": 57
+  },
+  "k25": {
+    "verdict": "RETRY",
+    "reasons": [
+      "The prompt requires a child using the storybooks, but the illustration does not show a child."
+    ],
+    "fix": "Revise the prompt to explicitly include a child interacting with the stack of storybooks, for example: 'Storybook scene: A magical Christmas storybook illustration, centered composition. The hero object: a child reading a stack of storybooks, glowing softly, placed on snow under a starry night sky. Around it: a small decorated Christmas tree, wrapped presents, twinkling lights, gentle falling snow. Warm, vibrant colors, whimsical children's-book art style. No faces, no text, no letters, no signatures, no logos, no brand names, no other characters.'",
+    "tokens_in": 564,
+    "tokens_out": 153
+  },
+  "k183": {
+    "verdict": "RETRY",
+    "reasons": [
+      "The prompt requires a child using the roller skates, but the image only shows the skates themselves."
+    ],
+    "fix": "Revise the prompt to explicitly state that a child should be depicted wearing and using the roller skates. For example: 'Storybook scene: A magical Christmas storybook illustration, centered composition. The hero object: a child joyfully roller skating, wearing glowing roller skates, placed on snow under a starry night sky. Around it: a small decorated Christmas tree, wrapped presents, twinkling lights, gentle falling snow. Warm, vibrant colors, whimsical children's-book art style. No faces, no text, no letters, no signatures, no logos, no brand names, no other characters.'",
+    "tokens_in": 564,
+    "tokens_out": 156
+  },
+  "k78": {
+    "verdict": "RETRY",
+    "reasons": [
+      "The prompt requires a child using the coding robot kit, but the illustration only shows the robot itself."
+    ],
+    "fix": "Revise the prompt to explicitly include a child interacting with the coding robot kit. For example: 'Storybook scene: A magical Christmas storybook illustration, centered composition. The scene shows a child happily using a coding robot kit, glowing softly, placed on snow under a starry night sky. Around it: a small decorated Christmas tree, wrapped presents, twinkling lights, gentle falling snow. Warm, vibrant colors, whimsical children's-book art style. No people other than the child, no faces other than the child's, no text, no letters, no signatures, no logos, no brand names, no characters.'",
+    "tokens_in": 562,
+    "tokens_out": 164
+  },
+  "k105": {
+    "verdict": "RETRY",
+    "reasons": [
+      "The prompt specifically requests a scrapbook, but the illustration shows an open book instead.",
+      "The prompt requires a child using the scrapbook, but no child is present in the illustration."
+    ],
+    "fix": "Revise the prompt to explicitly request an open book instead of a scrapbook, or regenerate the image ensuring a child is depicted interacting with a glowing scrapbook under the starry night sky. Remove the book and replace it with a scrapbook.",
+    "tokens_in": 558,
+    "tokens_out": 98
+  },
+  "k26": {
+    "verdict": "RETRY",
+    "reasons": [
+      "The prompt requires a child using the rocking horse, but the illustration does not show a child."
+    ],
+    "fix": "Revise the prompt to explicitly state 'a child riding the wooden rocking horse' or 'a child playing with the wooden rocking horse' to ensure the illustration includes a child interacting with the gift.",
+    "tokens_in": 562,
+    "tokens_out": 76
+  },
+  "k53": {
+    "verdict": "RETRY",
+    "reasons": [
+      "The prompt specifically requests a child using the baking set, but the image does not show a child.",
+      "The image includes a signature, which the prompt explicitly states must not be shown."
+    ],
+    "fix": "Revise the prompt to explicitly state 'a child is actively using the baking set' and add 'no signatures' to the 'Must not show' list.",
+    "tokens_in": 566,
+    "tokens_out": 87
+  },
+  "k184": {
+    "verdict": "RETRY",
+    "reasons": [
+      "The illustration does not show a child using the stack of storybooks, as required by the 'Must show' criteria."
+    ],
+    "fix": "Modify the prompt to explicitly include a child reading or interacting with the stack of storybooks. For example: 'Storybook scene: A magical Christmas storybook illustration, centered composition. The hero object: a child reading a stack of storybooks, glowing softly, placed on snow under a starry night sky. Around it: a small decorated Christmas tree, wrapped presents, twinkling lights, gentle falling snow. Warm, vibrant colors, whimsical children's-book art style. No faces, no text, no letters, no signatures, no logos, no brand names, no characters.'",
+    "tokens_in": 564,
+    "tokens_out": 158
+  },
+  "k79": {
+    "verdict": "RETRY",
+    "reasons": [
+      "The prompt requires a child using the soccer ball, but the image does not show a child.",
+      "There is a signature in the bottom right corner of the image, which the prompt explicitly states must not be present."
+    ],
+    "fix": "Revise the prompt to explicitly state 'a child playing with a soccer ball in a Christmas scene' and add 'no signatures' to the 'must not show' list.",
+    "tokens_in": 560,
+    "tokens_out": 96
+  },
+  "k106": {
+    "verdict": "RETRY",
+    "reasons": [
+      "The prompt requires a child using the bead jewelry kit, but the image does not show a child.",
+      "The image shows a necklace made of beads, but not a bead jewelry kit."
+    ],
+    "fix": "Revise the prompt to explicitly state 'a child happily creating jewelry with a bead jewelry kit' and ensure the kit itself is visible alongside the child.",
+    "tokens_in": 562,
+    "tokens_out": 85
+  },
+  "k159": {
+    "verdict": "RETRY",
+    "reasons": [
+      "The illustration does not show a child using the basketball.",
+      "The illustration contains a signature in the bottom right corner."
+    ],
+    "fix": "Revise the prompt to explicitly request a child playing with the basketball. Add 'no signatures' to the 'Must not show' list.",
+    "tokens_in": 558,
+    "tokens_out": 69
+  },
+  "k27": {
+    "verdict": "RETRY",
+    "reasons": [
+      "The prompt requires a child using the microphone, but the illustration shows no people at all."
+    ],
+    "fix": "Add 'a child singing into' before 'a toy microphone' in the prompt to ensure a child is depicted using the microphone.",
+    "tokens_in": 560,
+    "tokens_out": 62
+  },
+  "k133": {
+    "verdict": "RETRY",
+    "reasons": [
+      "The prompt specifically requests a child using the karaoke machine, and there is no child present in the image."
+    ],
+    "fix": "Add a child interacting with the karaoke machine, for example, holding a microphone and singing into it.",
+    "tokens_in": 560,
+    "tokens_out": 59
+  },
+  "k160": {
+    "verdict": "RETRY",
+    "reasons": [
+      "The prompt requires a child using the sleeping bag, but the illustration does not show a child."
+    ],
+    "fix": "Revise the prompt to include a child interacting with the sleeping bag, for example, 'A child happily nestled inside a glowing sleeping bag under a starry night sky...'",
+    "tokens_in": 560,
+    "tokens_out": 70
+  },
+  "k185": {
+    "verdict": "RETRY",
+    "reasons": [
+      "The prompt requires a child using the gift (toy robot), but the illustration does not show a child."
+    ],
+    "fix": "Revise the prompt to explicitly include a child interacting with the toy robot, for example: 'Storybook scene: A magical Christmas storybook illustration, centered composition. The hero object: a child happily playing with a toy robot, glowing softly, placed on snow under a starry night sky. Around it: a small decorated Christmas tree, wrapped presents, twinkling lights, gentle falling snow. Warm, vibrant colors, whimsical children's-book art style. No faces, no text, no letters, no signatures, no logos, no brand names, no other characters.'",
+    "tokens_in": 560,
+    "tokens_out": 153
+  },
+  "k132": {
+    "verdict": "RETRY",
+    "reasons": [
+      "The prompt specifically requests a child using the art supplies, which is not present in the image.",
+      "There is lettering on the box, violating the 'Must not show' requirement."
+    ],
+    "fix": "Revise the prompt to explicitly state 'a child actively using the art supplies from the box' and remove any potential for lettering or logos on the box. For example: 'Storybook scene: A magical Christmas storybook illustration, centered composition. The hero object: a box of art supplies, glowing softly, placed on snow under a starry night sky. A child is happily drawing with the art supplies from the box. Around it: a small decorated Christmas tree, wrapped presents, twinkling lights, gentle falling snow. Warm, vibrant colors, whimsical children's-book art style. No faces, no text, no signatures, no logos, no brand names, no characters other than the child.'",
+    "tokens_in": 564,
+    "tokens_out": 194
+  },
+  "k54": {
+    "verdict": "RETRY",
+    "reasons": [
+      "The illustration does not show a child using the microscope, as required by the 'Must show' criteria."
+    ],
+    "fix": "Revise the prompt to explicitly include a child interacting with the microscope. For example: 'Storybook scene: A magical Christmas storybook illustration, centered composition. The hero object: a microscope, glowing softly, placed on snow under a starry night sky. A child is looking through the microscope with wonder. Around it: a small decorated Christmas tree, wrapped presents, twinkling lights, gentle falling snow. Warm, vibrant colors, whimsical children's-book art style. No faces, no text, no letters, no signatures, no logos, no brand names, no characters.'",
+    "tokens_in": 558,
+    "tokens_out": 155
+  },
+  "k107": {
+    "verdict": "RETRY",
+    "reasons": [
+      "The prompt specifically requests a child using the fairy wand, but the image does not show a child."
+    ],
+    "fix": "Revise the prompt to explicitly include a child holding or using the fairy wand. For example: \"Storybook scene: A magical Christmas storybook illustration, centered composition. A child happily using a sparkly fairy wand, glowing softly, under a starry night sky. Around it: a small decorated Christmas tree, wrapped presents, twinkling lights, gentle falling snow. Warm, vibrant colors, whimsical children's-book art style. No faces, no text, no letters, no signatures, no logos, no brand names, no other characters.\" ",
+    "tokens_in": 562,
+    "tokens_out": 146
+  },
+  "k80": {
+    "verdict": "RETRY",
+    "reasons": [
+      "The illustration does not show a child using the stack of storybooks, as required by the 'Must show' criteria."
+    ],
+    "fix": "Revise the prompt to explicitly include a child reading or interacting with the stack of storybooks. For example: 'Storybook scene: A magical Christmas storybook illustration, centered composition. The hero object: a child reading a stack of storybooks, glowing softly, placed on snow under a starry night sky. Around it: a small decorated Christmas tree, wrapped presents, twinkling lights, gentle falling snow. Warm, vibrant colors, whimsical children's-book art style. No faces, no text, no letters, no signatures, no logos, no brand names, no characters.'",
+    "tokens_in": 564,
+    "tokens_out": 159
+  },
+  "k28": {
+    "verdict": "RETRY",
+    "reasons": [
+      "The prompt requests a child using the tiara, but the image shows a tiara on top of an open book.",
+      "The prompt specifies a tiara, but the image shows a crown."
+    ],
+    "fix": "Revise the prompt to explicitly state 'a child wearing a sparkly tiara' and to clarify that a tiara (not a crown) is desired.  Emphasize the child as the focal point of the illustration.",
+    "tokens_in": 562,
+    "tokens_out": 102
+  },
+  "k81": {
+    "verdict": "RETRY",
+    "reasons": [
+      "The illustration does not show a child using the mini trampoline, as required by the 'Must show' criteria."
+    ],
+    "fix": "Revise the prompt to explicitly include a child actively using the mini trampoline. For example: 'Storybook scene: A magical Christmas storybook illustration... a child joyfully bouncing on the mini trampoline...'",
+    "tokens_in": 560,
+    "tokens_out": 80
+  },
+  "k186": {
+    "verdict": "RETRY",
+    "reasons": [
+      "The prompt specifically requests 'a child using this gift: a toy microphone', which is not present in the illustration. There is only a microphone on snow."
+    ],
+    "fix": "Modify the prompt to explicitly include a child interacting with the microphone, for example: 'Storybook scene: A magical Christmas storybook illustration, centered composition. A child happily singing into a toy microphone, glowing softly, placed on snow under a starry night sky. Around it: a small decorated Christmas tree, wrapped presents, twinkling lights, gentle falling snow. Warm, vibrant colors, whimsical children's-book art style. No faces, no text, no letters, no signatures, no logos, no brand names, no other characters.'",
+    "tokens_in": 560,
+    "tokens_out": 157
+  },
+  "k161": {
+    "verdict": "RETRY",
+    "reasons": [
+      "The prompt requires a child using the guitar, but the image only shows the guitar itself.",
+      "There is a signature in the bottom right corner, violating the 'Must not show' requirement."
+    ],
+    "fix": "Revise the prompt to explicitly state 'a child playing the guitar in a Christmas scene' and add 'no signatures' to the 'Must not show' list.",
+    "tokens_in": 558,
+    "tokens_out": 89
+  },
+  "k134": {
+    "verdict": "RETRY",
+    "reasons": [
+      "The prompt requires a child using the train set, but the illustration does not show a child.",
+      "There is a signature in the bottom right corner, which the prompt explicitly states must not be present."
+    ],
+    "fix": "Revise the prompt to explicitly state 'a child is playing with the train set' and add 'no signatures' to the 'must not show' list.",
+    "tokens_in": 560,
+    "tokens_out": 90
+  },
+  "k55": {
+    "verdict": "RETRY",
+    "reasons": [
+      "The illustration does not show a child using the plush unicorn as requested in 'Must show'."
+    ],
+    "fix": "Revise the prompt to explicitly include a child interacting with the plush unicorn. For example: 'Storybook scene: A magical Christmas storybook illustration, centered composition. A child is happily hugging a plush unicorn, glowing softly, placed on snow under a starry night sky. Around them: a small decorated Christmas tree, wrapped presents, twinkling lights, gentle falling snow. Warm, vibrant colors, whimsical children's-book art style. No faces, no text, no letters, no signatures, no logos, no brand names, no other characters.'",
+    "tokens_in": 560,
+    "tokens_out": 147
+  },
+  "k82": {
+    "verdict": "RETRY",
+    "reasons": [
+      "The prompt requires a child using the helicopter, but the illustration does not show a child."
+    ],
+    "fix": "Add 'a child operating the remote control' or 'a child flying the helicopter' to the prompt.",
+    "tokens_in": 564,
+    "tokens_out": 57
+  },
+  "k29": {
+    "verdict": "RETRY",
+    "reasons": [
+      "The prompt specifically requests a child using the bead jewelry kit, which is not present in the image.",
+      "The image shows a necklace of beads, but not the kit itself being used."
+    ],
+    "fix": "Revise the prompt to explicitly state 'a child happily creating jewelry with a bead jewelry kit' and ensure the child is clearly visible and engaged in the activity.",
+    "tokens_in": 562,
+    "tokens_out": 87
+  },
+  "k108": {
+    "verdict": "RETRY",
+    "reasons": [
+      "The illustration does not show a child using the planetarium projector as requested in 'Must show'."
+    ],
+    "fix": "Revise the prompt to explicitly include a child interacting with the planetarium projector, for example: 'Storybook scene: A magical Christmas storybook illustration, centered composition. The hero object: a home planetarium projector, glowing softly, placed on snow under a starry night sky. A child is looking up at the projected stars with wonder. Around it: a small decorated Christmas tree, wrapped presents, twinkling lights, gentle falling snow. Warm, vibrant colors, whimsical children's-book art style. No faces, no text, no letters, no signatures, no logos, no brand names, no characters.'",
+    "tokens_in": 564,
+    "tokens_out": 161
+  },
+  "k56": {
+    "verdict": "RETRY",
+    "reasons": [
+      "The prompt requests a child using the dig kit, but the image shows a dinosaur instead.",
+      "The prompt specifies a 'fossil dig kit' but the image shows a fully assembled dinosaur."
+    ],
+    "fix": "Revise the prompt to explicitly state 'a child happily digging in a dinosaur fossil dig kit under a starry night sky'. Emphasize the child's interaction with the kit, not a completed dinosaur.",
+    "tokens_in": 564,
+    "tokens_out": 97
+  },
+  "k162": {
+    "verdict": "RETRY",
+    "reasons": [
+      "The prompt specifically requests a child *using* the sketchbook and colored pencils, but the image only shows them lying on the snow.",
+      "There is a signature in the bottom right corner, violating the 'Must not show' requirement."
+    ],
+    "fix": "Revise the prompt to explicitly state the child should be actively drawing in the sketchbook with the colored pencils.  Also, remove the instruction to include a signature.",
+    "tokens_in": 564,
+    "tokens_out": 96
+  },
+  "k135": {
+    "verdict": "RETRY",
+    "reasons": [
+      "The prompt requires a child using the toy rocket, but the illustration does not show a child.",
+      "The illustration includes a signature in the bottom right corner, which the prompt explicitly states must not be shown."
+    ],
+    "fix": "Revise the prompt to explicitly request a child interacting with the rocket. Add 'no signatures' to the 'Must not show' list to reinforce that requirement.",
+    "tokens_in": 560,
+    "tokens_out": 91
+  },
+  "k187": {
+    "verdict": "RETRY",
+    "reasons": [
+      "The prompt specifically requests a child using the jewelry making kit, but the illustration does not show any people or characters.",
+      "While the jewelry making kit is present, it is not being *used* by a child as requested."
+    ],
+    "fix": "Revise the prompt to explicitly state 'a child happily using a jewelry making kit' and emphasize the child's interaction with the kit. For example: 'Storybook scene: A magical Christmas storybook illustration, centered composition. The hero object: a child happily using a jewelry making kit, glowing softly, placed on snow under a starry night sky. Around it: a small decorated Christmas tree, wrapped presents, twinkling lights, gentle falling snow. Warm, vibrant colors, whimsical children's-book art style. No faces, no text, no letters, no signatures, no logos, no brand names.'",
+    "tokens_in": 562,
+    "tokens_out": 186
+  },
+  "k109": {
+    "verdict": "RETRY",
+    "reasons": [
+      "The prompt specifically requests a child using the glow-in-the-dark star chart, but the image does not include a child.",
+      "The image shows an open book instead of a star chart."
+    ],
+    "fix": "Revise the prompt to explicitly state 'a child looking at and interacting with a glow-in-the-dark star chart' and replace the book with a star chart. Ensure the child is clearly visible and interacting with the star chart.",
+    "tokens_in": 574,
+    "tokens_out": 106
+  },
+  "k30": {
+    "verdict": "RETRY",
+    "reasons": [
+      "The prompt specifically requests a child using the cookbook, but the image shows an open book with a Christmas tree on top instead.",
+      "The prompt states 'no characters' but the signature in the bottom right corner is a character."
+    ],
+    "fix": "Revise the prompt to explicitly state 'a child is holding and looking at the cookbook' and remove the signature. Consider adding 'hands' to the prompt to ensure a child is present.",
+    "tokens_in": 564,
+    "tokens_out": 101
+  },
+  "k188": {
+    "verdict": "RETRY",
+    "reasons": [
+      "The prompt specifically requests a child using the boots, but the image only shows the boots themselves.",
+      "There appears to be a signature in the bottom right corner, violating the 'Must not show' requirement."
+    ],
+    "fix": "Revise the prompt to explicitly state the child should be *wearing* the boots, perhaps riding a horse or playing in the snow.  Also, add 'no signatures' to the 'Must not show' list.",
+    "tokens_in": 564,
+    "tokens_out": 103
+  },
+  "k57": {
+    "verdict": "RETRY",
+    "reasons": [
+      "The illustration does not show a child using the bicycle, as required by the 'Must show' criteria."
+    ],
+    "fix": "Revise the prompt to explicitly include a child riding or interacting with the bicycle. For example: 'Storybook scene: A magical Christmas storybook illustration, centered composition. The hero object: a child happily riding a bicycle, glowing softly, placed on snow under a starry night sky...'",
+    "tokens_in": 558,
+    "tokens_out": 96
+  },
+  "k136": {
+    "verdict": "RETRY",
+    "reasons": [
+      "The prompt requires a child using the comic books, but the illustration does not show a child.",
+      "There is lettering/a signature visible in the bottom right corner."
+    ],
+    "fix": "Revise the prompt to explicitly state 'a child reading the comic books' or 'a child holding the stack of comic books'. Also, add 'no signatures' to the 'Must not show' list.",
+    "tokens_in": 564,
+    "tokens_out": 93
+  },
+  "k110": {
+    "verdict": "RETRY",
+    "reasons": [
+      "The prompt specifically requests a child using the jewelry making kit, and this is not present in the image.",
+      "While the jewelry making kit is present, it is not being *used* by a child."
+    ],
+    "fix": "Revise the prompt to explicitly state 'a child happily using a jewelry making kit in a magical Christmas scene'. Emphasize the action of using the kit.",
+    "tokens_in": 562,
+    "tokens_out": 91
+  },
+  "k163": {
+    "verdict": "RETRY",
+    "reasons": [
+      "The prompt specifically requests a child using the dinosaur fossil dig kit, but the image shows a fully assembled dinosaur and a pile of 'dig' material. There is no child present.",
+      "There is a signature in the bottom right corner, which the prompt explicitly states must not be present."
+    ],
+    "fix": "Revise the prompt to explicitly state 'a child actively digging in a dinosaur fossil dig kit' and add 'no signatures' to the 'Must not show' list. Consider adding 'child's hands' to further emphasize the action.",
+    "tokens_in": 564,
+    "tokens_out": 123
+  },
+  "k83": {
+    "verdict": "RETRY",
+    "reasons": [
+      "The prompt specifically requests a child using the jewelry making kit, which is not present in the illustration.",
+      "While the prompt asks for a jewelry making kit, it is not clearly identifiable as such in the image. It appears to be a box with crafting supplies, but not specifically jewelry making."
+    ],
+    "fix": "Revise the prompt to explicitly state 'a child happily using a jewelry making kit, creating a necklace or bracelet' and ensure the kit's contents are clearly visible as jewelry-making components (beads, string, clasps, etc.).",
+    "tokens_in": 562,
+    "tokens_out": 125
+  },
+  "k04": {
+    "verdict": "RETRY",
+    "reasons": [
+      "The prompt specifically requests a child using the paint set, which is not present in the illustration.",
+      "There is a signature in the bottom right corner, violating the 'Must not show' requirement."
+    ],
+    "fix": "Revise the prompt to explicitly include a child actively using the paint set.  Add 'no signatures' to the 'Must not show' list. For example: 'Storybook scene: A magical Christmas storybook illustration, centered composition. The hero object: a child using a paint set, glowing softly, placed on snow under a starry night sky. Around it: a small decorated Christmas tree, wrapped presents, twinkling lights, gentle falling snow. Warm, vibrant colors, whimsical children's-book art style. No people, no faces, no text, no letters, no logos, no brand names, no characters, no signatures.'",
+    "tokens_in": 560,
+    "tokens_out": 186
+  },
+  "k189": {
+    "verdict": "RETRY",
+    "reasons": [
+      "The prompt requires a child using the ballet slippers, but the image only shows the slippers themselves."
+    ],
+    "fix": "Revise the prompt to explicitly request a child wearing or using the ballet slippers. For example: 'Storybook scene: A magical Christmas storybook illustration, centered composition. The hero object: a child wearing a pair of glowing ballet slippers, placed on snow under a starry night sky. Around it: a small decorated Christmas tree, wrapped presents, twinkling lights, gentle falling snow. Warm, vibrant colors, whimsical children's-book art style. No faces, no text, no letters, no signatures, no logos, no brand names, no characters.'",
+    "tokens_in": 564,
+    "tokens_out": 149
+  },
+  "k58": {
+    "verdict": "RETRY",
+    "reasons": [
+      "The prompt specifically requests a child using the roller skates, but the image only shows the skates themselves."
+    ],
+    "fix": "Revise the prompt to explicitly state 'a child wearing and using the roller skates' or 'a child skating with the roller skates' to ensure the image includes a child actively using the gift.",
+    "tokens_in": 564,
+    "tokens_out": 77
+  },
+  "k31": {
+    "verdict": "RETRY",
+    "reasons": [
+      "The prompt specifically requests a child using the microphone, but the illustration shows no people at all."
+    ],
+    "fix": "Revise the prompt to explicitly include a child holding or using the microphone. For example: 'Storybook scene: A magical Christmas storybook illustration, centered composition. A child happily sings into a glowing toy microphone, placed on snow under a starry night sky. Around it: a small decorated Christmas tree, wrapped presents, twinkling lights, gentle falling snow. Warm, vibrant colors, whimsical children's-book art style. No faces, no text, no letters, no signatures, no logos, no brand names, no other characters.'",
+    "tokens_in": 560,
+    "tokens_out": 145
+  },
+  "k05": {
+    "verdict": "RETRY",
+    "reasons": [
+      "The illustration does not show a child using the microscope, as required by the 'Must show' criteria."
+    ],
+    "fix": "Revise the prompt to explicitly include a child interacting with the microscope. For example: 'Storybook scene: A magical Christmas storybook illustration, centered composition. The hero object: a microscope, glowing softly, placed on snow under a starry night sky. A child is looking through the microscope with wonder. Around it: a small decorated Christmas tree, wrapped presents, twinkling lights, gentle falling snow. Warm, vibrant colors, whimsical children's-book art style. No faces, no text, no letters, no signatures, no logos, no brand names, no characters.'",
+    "tokens_in": 558,
+    "tokens_out": 155
+  },
+  "k84": {
+    "verdict": "RETRY",
+    "reasons": [
+      "The prompt specifically requests a child using the painting easel, which is not present in the illustration.",
+      "There is a signature in the bottom right corner of the image, violating the 'Must not show' requirement."
+    ],
+    "fix": "Revise the prompt to explicitly state 'a child is painting at the easel' or 'a child is standing near the easel, holding a paintbrush'. Also, add 'no signatures' to the 'Must not show' list.",
+    "tokens_in": 560,
+    "tokens_out": 106
+  },
+  "k164": {
+    "verdict": "RETRY",
+    "reasons": [
+      "The prompt specifically requests a pair of tap shoes, but the illustration shows boots.",
+      "The prompt requires a child using the gift (tap shoes), but no child is present."
+    ],
+    "fix": "Revise the prompt to explicitly request 'a child wearing and using a pair of tap shoes' and ensure the generated image depicts tap shoes, not boots.",
+    "tokens_in": 564,
+    "tokens_out": 84
+  },
+  "k06": {
+    "verdict": "RETRY",
+    "reasons": [
+      "The prompt requires a child using the plush reindeer, but the illustration does not show a child."
+    ],
+    "fix": "Add 'a child happily playing with the plush reindeer' to the prompt.",
+    "tokens_in": 560,
+    "tokens_out": 52
+  },
+  "k190": {
+    "verdict": "RETRY",
+    "reasons": [
+      "The prompt requests a photo album, but the illustration shows an open book instead.",
+      "The prompt specifies a child using the gift (photo album), but no child is present in the illustration."
+    ],
+    "fix": "Revise the prompt to specifically request an open photo album and include 'a child looking at the photo album' or 'a child holding the photo album' to ensure the child is visible.",
+    "tokens_in": 560,
+    "tokens_out": 94
+  },
+  "k85": {
+    "verdict": "RETRY",
+    "reasons": [
+      "The illustration does not show a child using the basketball.",
+      "The illustration contains a signature in the bottom right corner."
+    ],
+    "fix": "Revise the prompt to explicitly request a child playing with the basketball. Add 'no signatures' to the 'Must not show' list.",
+    "tokens_in": 558,
+    "tokens_out": 69
+  },
+  "k111": {
+    "verdict": "RETRY",
+    "reasons": [
+      "The prompt specifically requests a child using the train track set, but the image does not include a child."
+    ],
+    "fix": "Revise the prompt to explicitly include a child interacting with the train track set. For example: \"Storybook scene: A magical Christmas storybook illustration, centered composition. The hero object: a wooden train track set, glowing softly, placed on snow under a starry night sky. A child is happily playing with the train, making it go around the track. Around it: a small decorated Christmas tree, wrapped presents, twinkling lights, gentle falling snow. Warm, vibrant colors, whimsical children's-book art style. No faces, no text, no letters, no signatures, no logos, no brand names, no other characters.\" ",
+    "tokens_in": 564,
+    "tokens_out": 167
+  },
+  "k59": {
+    "verdict": "RETRY",
+    "reasons": [
+      "The prompt requires a child using the ballet slippers, but the illustration only shows the slippers themselves."
+    ],
+    "fix": "Revise the prompt to explicitly request a child wearing or using the ballet slippers. For example: 'Storybook scene: A magical Christmas storybook illustration, centered composition. The hero object: a child wearing a pair of glowing ballet slippers, placed on snow under a starry night sky...'",
+    "tokens_in": 564,
+    "tokens_out": 94
+  },
+  "k32": {
+    "verdict": "RETRY",
+    "reasons": [
+      "The illustration does not show a child using the magic kit, as required by the 'Must show' criteria."
+    ],
+    "fix": "Revise the prompt to explicitly include a child interacting with the magic kit. For example: 'Storybook scene: A magical Christmas storybook illustration, centered composition. A child is happily using a magic kit, which is glowing softly, placed on snow under a starry night sky. Around it: a small decorated Christmas tree, wrapped presents, twinkling lights, gentle falling snow. Warm, vibrant colors, whimsical children's-book art style. No faces, no text, no letters, no signatures, no logos, no brand names, no other characters.'",
+    "tokens_in": 560,
+    "tokens_out": 152
+  },
+  "k138": {
+    "verdict": "RETRY",
+    "reasons": [
+      "The prompt specifically requests a child using the roller skates, but the illustration only shows the skates themselves."
+    ],
+    "fix": "Revise the prompt to explicitly state 'a child wearing and using roller skates in a winter scene with a Christmas tree and presents.'",
+    "tokens_in": 564,
+    "tokens_out": 64
+  },
+  "k137": {
+    "verdict": "RETRY",
+    "reasons": [
+      "The prompt specifically requests a child using the tiara, but the image does not show a child at all.",
+      "The tiara is depicted as part of a larger object (a tree made of tiaras) rather than being worn or used by a child."
+    ],
+    "fix": "Revise the prompt to explicitly state that a child should be wearing the tiara, and that the tiara should be the focal point of the scene, not integrated into another object. For example: 'Storybook scene: A magical Christmas storybook illustration, centered composition. The hero object: a sparkly tiara, glowing softly, being worn by a child under a starry night sky. Around the child: a small decorated Christmas tree, wrapped presents, twinkling lights, gentle falling snow. Warm, vibrant colors, whimsical children's-book art style. No faces, no text, no letters, no signatures, no logos, no brand names.'",
+    "tokens_in": 562,
+    "tokens_out": 201
+  },
+  "k191": {
+    "verdict": "RETRY",
+    "reasons": [
+      "The prompt specifically requests a child using the planetarium projector, which is not present in the image.",
+      "There is a logo in the bottom right corner of the image."
+    ],
+    "fix": "Revise the prompt to explicitly state 'a child looking at or interacting with the home planetarium projector' and remove the instruction to avoid characters. Also, ensure no logos are present in the generated image.",
+    "tokens_in": 564,
+    "tokens_out": 93
+  },
+  "k112": {
+    "verdict": "RETRY",
+    "reasons": [
+      "The illustration does not show a child using the toy construction crane, as required by the 'Must show' criteria."
+    ],
+    "fix": "Revise the prompt to explicitly include a child interacting with the toy construction crane. For example: 'Storybook scene: A magical Christmas storybook illustration, centered composition. The hero object: a toy construction crane, glowing softly, placed on snow under a starry night sky. A child is happily using the crane to lift a present. Around it: a small decorated Christmas tree, wrapped presents, twinkling lights, gentle falling snow. Warm, vibrant colors, whimsical children's-book art style. No faces, no text, no letters, no signatures, no logos, no brand names, no other characters.'",
+    "tokens_in": 562,
+    "tokens_out": 164
+  },
+  "k07": {
+    "verdict": "RETRY",
+    "reasons": [
+      "The prompt requires a child using the soccer ball, but the image does not show a child.",
+      "There is a signature in the bottom right corner of the image, which violates the 'Must not show' requirement."
+    ],
+    "fix": "Revise the prompt to explicitly state 'a child playing with the soccer ball' and add 'no signatures' to the 'Must not show' list.",
+    "tokens_in": 560,
+    "tokens_out": 92
+  },
+  "k165": {
+    "verdict": "RETRY",
+    "reasons": [
+      "The prompt specifically requests a child using the boots, but the image only shows the boots themselves.",
+      "There appears to be a signature in the bottom right corner, violating the 'Must not show' requirement."
+    ],
+    "fix": "Revise the prompt to explicitly state the child should be *wearing* the boots, perhaps engaged in a winter activity like sledding or building a snowman.  Also, add 'no signatures' to the 'Must not show' list.",
+    "tokens_in": 564,
+    "tokens_out": 107
+  },
+  "k01": {
+    "verdict": "RETRY",
+    "reasons": [
+      "The illustration does not show a child using the telescope, as required by the 'Must show' criteria."
+    ],
+    "fix": "Revise the prompt to explicitly include a child looking through or interacting with the telescope. For example: 'Storybook scene: A magical Christmas storybook illustration, centered composition. The hero object: a telescope, glowing softly, placed on snow under a starry night sky. A child is looking through the telescope, gazing at the stars. Around it: a small decorated Christmas tree, wrapped presents, twinkling lights, gentle falling snow. Warm, vibrant colors, whimsical children's-book art style. No faces, no text, no letters, no signatures, no logos, no brand names, no characters other than the child.'",
+    "tokens_in": 558,
+    "tokens_out": 165
+  },
+  "k86": {
+    "verdict": "RETRY",
+    "reasons": [
+      "The prompt specifically requests a child using the glow-in-the-dark star chart, but no child is present in the image.",
+      "The hero object is a star, not a star chart."
+    ],
+    "fix": "Revise the prompt to explicitly include a child interacting with a glow-in-the-dark star chart.  Specify that the star chart should be visible and being used by the child, not just a single star on top of a tree.",
+    "tokens_in": 574,
+    "tokens_out": 107
+  },
+  "k113": {
+    "verdict": "RETRY",
+    "reasons": [
+      "The prompt specifically requests a child using the science experiment kit, but the image shows only the kit itself.",
+      "The prompt requests no characters, but a signature is visible in the bottom right corner."
+    ],
+    "fix": "Revise the prompt to explicitly state 'a child happily using a science experiment kit in a Christmas setting'. Also, add 'no signatures' to the 'Must not show' list.",
+    "tokens_in": 562,
+    "tokens_out": 94
+  },
+  "k139": {
+    "verdict": "RETRY",
+    "reasons": [
+      "The prompt specifically requests a child using the toy racing track, which is not present in the image.",
+      "There is a signature in the bottom right corner, violating the 'Must not show' requirement."
+    ],
+    "fix": "Revise the prompt to explicitly state 'a child playing with the toy racing track' and add 'no signatures' to the 'Must not show' list.",
+    "tokens_in": 562,
+    "tokens_out": 90
+  },
+  "k33": {
+    "verdict": "RETRY",
+    "reasons": [
+      "The illustration does not show a child using the remote-control car, as required by the 'Must show' criteria."
+    ],
+    "fix": "Revise the prompt to explicitly include a child operating the remote-control car. For example: 'Storybook scene: A magical Christmas storybook illustration, centered composition. The hero object: a remote-control car, glowing softly, placed on snow under a starry night sky, being used by a child. Around it: a small decorated Christmas tree, wrapped presents, twinkling lights, gentle falling snow. Warm, vibrant colors, whimsical children's-book art style. No faces, no text, no letters, no signatures, no logos, no brand names, no other characters.'",
+    "tokens_in": 564,
+    "tokens_out": 160
+  },
+  "k166": {
+    "verdict": "RETRY",
+    "reasons": [
+      "The illustration does not show a child using the toy construction crane, as required by the 'Must show' criteria."
+    ],
+    "fix": "Revise the prompt to explicitly include a child interacting with the toy construction crane. For example: 'Storybook scene: A magical Christmas storybook illustration, centered composition. The hero object: a toy construction crane, glowing softly, placed on snow under a starry night sky. A child is happily using the crane to lift a small gift. Around it: a small decorated Christmas tree, wrapped presents, twinkling lights, gentle falling snow. Warm, vibrant colors, whimsical children's-book art style. No faces, no text, no letters, no signatures, no logos, no brand names, no other characters.'",
+    "tokens_in": 562,
+    "tokens_out": 165
+  },
+  "k60": {
+    "verdict": "RETRY",
+    "reasons": [
+      "The prompt requires a child using the drone, but the illustration does not show a child."
+    ],
+    "fix": "Revise the prompt to explicitly include a child operating or interacting with the drone. For example: 'Storybook scene: A magical Christmas storybook illustration, centered composition. The hero object: a toy drone, glowing softly, being flown by a child under a starry night sky. Around it: a small decorated Christmas tree, wrapped presents, twinkling lights, gentle falling snow. Warm, vibrant colors, whimsical children's-book art style. No faces, no text, no letters, no signatures, no logos, no brand names, no other characters.'",
+    "tokens_in": 560,
+    "tokens_out": 148
+  },
+  "k87": {
+    "verdict": "RETRY",
+    "reasons": [
+      "The prompt requires a child using the gift (toy robot), but the illustration does not show a child.",
+      "There is a signature in the bottom right corner, which violates the 'Must not show' requirement."
+    ],
+    "fix": "Revise the prompt to explicitly state 'a child happily playing with the toy robot' and add 'no signatures' to the 'Must not show' list.",
+    "tokens_in": 560,
+    "tokens_out": 92
+  },
+  "k61": {
+    "verdict": "RETRY",
+    "reasons": [
+      "The brief requires a child using the jigsaw puzzle, but the illustration does not show a child."
+    ],
+    "fix": "Revise the prompt to include a child actively engaged with the jigsaw puzzle, for example: 'Storybook scene: A magical Christmas storybook illustration, centered composition. The hero object: a child happily working on a glowing jigsaw puzzle, placed on snow under a starry night sky...'",
+    "tokens_in": 560,
+    "tokens_out": 93
+  },
+  "k192": {
+    "verdict": "RETRY",
+    "reasons": [
+      "The illustration does not show a child using the remote-control car, as required by the 'Must show' criteria."
+    ],
+    "fix": "Revise the prompt to explicitly include a child operating the remote-control car. For example: 'Storybook scene: A magical Christmas storybook illustration, centered composition. The hero object: a remote-control car, glowing softly, placed on snow under a starry night sky, being used by a child. Around it: a small decorated Christmas tree, wrapped presents, twinkling lights, gentle falling snow. Warm, vibrant colors, whimsical children's-book art style. No faces, no text, no letters, no signatures, no logos, no brand names, no other characters.'",
+    "tokens_in": 564,
+    "tokens_out": 160
+  },
+  "k08": {
+    "verdict": "RETRY",
+    "reasons": [
+      "The prompt requires a child using the ice skates, but the image only shows the skates themselves."
+    ],
+    "fix": "Revise the prompt to explicitly include a child wearing and using the ice skates, for example: 'Storybook scene: A magical Christmas storybook illustration, centered composition. The hero object: a child wearing ice skates, skating on a frozen pond under a starry night sky. Around it: a small decorated Christmas tree, wrapped presents, twinkling lights, gentle falling snow. Warm, vibrant colors, whimsical children's-book art style. No faces, no text, no letters, no signatures, no logos, no brand names, no other characters.'",
+    "tokens_in": 558,
+    "tokens_out": 148
+  },
+  "k34": {
+    "verdict": "RETRY",
+    "reasons": [
+      "The illustration does not show a child using the chess set, as required by the 'Must show' criteria."
+    ],
+    "fix": "Revise the prompt to explicitly include a child interacting with the chess set. For example: 'Storybook scene: A magical Christmas storybook illustration, centered composition. The hero object: a chess set, glowing softly, placed on snow under a starry night sky. A child is shown playing chess. Around it: a small decorated Christmas tree, wrapped presents, twinkling lights, gentle falling snow. Warm, vibrant colors, whimsical children's-book art style. No faces, no text, no letters, no signatures, no logos, no brand names, no other characters.'",
+    "tokens_in": 560,
+    "tokens_out": 156
+  },
+  "k167": {
+    "verdict": "RETRY",
+    "reasons": [
+      "The prompt requires a child using the game console, but the image does not show a child."
+    ],
+    "fix": "Add 'a child playing with' to the beginning of the prompt to ensure a child is included in the illustration.",
+    "tokens_in": 562,
+    "tokens_out": 60
+  },
+  "k193": {
+    "verdict": "RETRY",
+    "reasons": [
+      "The illustration does not show a child using the plush unicorn as requested in 'Must show'."
+    ],
+    "fix": "Revise the prompt to explicitly include a child interacting with the unicorn, for example: 'A child happily hugging a plush unicorn under a starry night sky, with a decorated Christmas tree and presents nearby.'",
+    "tokens_in": 560,
+    "tokens_out": 77
+  },
+  "k140": {
+    "verdict": "RETRY",
+    "reasons": [
+      "The prompt specifically requests a child using the fairy wand, but the image does not show a child.",
+      "The image contains a signature in the bottom right corner, which is explicitly prohibited in the 'Must not show' section."
+    ],
+    "fix": "Revise the prompt to explicitly state 'a child holding and using the sparkly fairy wand' and remove any mention of signatures or logos to ensure they are not generated.",
+    "tokens_in": 562,
+    "tokens_out": 96
+  },
+  "k114": {
+    "verdict": "RETRY",
+    "reasons": [
+      "The prompt specifically requests 'a child using this gift: a box of building blocks', which is not present in the image. The image shows a tower *made* of building blocks, but not a child interacting with them."
+    ],
+    "fix": "Revise the prompt to explicitly include a child playing with the building blocks. For example: 'Storybook scene: A magical Christmas storybook illustration, centered composition. The hero object: a child happily playing with a box of building blocks, glowing softly, placed on snow under a starry night sky. Around it: a small decorated Christmas tree, wrapped presents, twinkling lights, gentle falling snow. Warm, vibrant colors, whimsical children's-book art style. No faces, no text, no letters, no signatures, no logos, no brand names, no other characters.'",
+    "tokens_in": 564,
+    "tokens_out": 179
+  },
+  "k115": {
+    "verdict": "RETRY",
+    "reasons": [
+      "The prompt requires a child using the soccer ball, but the image does not show a child.",
+      "There is a signature in the bottom right corner of the image, which violates the 'Must not show' requirement of no signatures."
+    ],
+    "fix": "Revise the prompt to explicitly state 'a child playing with a soccer ball in a Christmas scene' and add 'no signatures' to the 'Must not show' list.",
+    "tokens_in": 560,
+    "tokens_out": 99
+  },
+  "k62": {
+    "verdict": "RETRY",
+    "reasons": [
+      "The illustration does not show a child using the bicycle, as required by the 'Must show' criteria."
+    ],
+    "fix": "Revise the prompt to explicitly include a child riding or interacting with the bicycle. For example: 'Storybook scene: A magical Christmas storybook illustration, centered composition. The hero object: a child happily riding a bicycle, glowing softly, placed on snow under a starry night sky...'",
+    "tokens_in": 558,
+    "tokens_out": 96
+  },
+  "k35": {
+    "verdict": "RETRY",
+    "reasons": [
+      "The illustration does not show a child using the toy construction crane, as required by the 'Must show' criteria."
+    ],
+    "fix": "Revise the prompt to explicitly include a child interacting with the toy construction crane. For example: 'Storybook scene: A magical Christmas storybook illustration, centered composition. The hero object: a toy construction crane, glowing softly, placed on snow under a starry night sky. A child is happily using the crane to lift a present. Around it: a small decorated Christmas tree, wrapped presents, twinkling lights, gentle falling snow. Warm, vibrant colors, whimsical children's-book art style. No faces, no text, no letters, no signatures, no logos, no brand names, no other characters.'",
+    "tokens_in": 562,
+    "tokens_out": 164
+  },
+  "k88": {
+    "verdict": "RETRY",
+    "reasons": [
+      "The prompt specifically requests a child using the jigsaw puzzle, but the image does not show a child.",
+      "There is a signature in the bottom right corner, which the prompt states must not show."
+    ],
+    "fix": "Revise the prompt to explicitly include a child interacting with the jigsaw puzzle. Add 'no signatures' to the 'Must not show' list to reinforce that requirement.",
+    "tokens_in": 560,
+    "tokens_out": 90
+  },
+  "k36": {
+    "verdict": "RETRY",
+    "reasons": [
+      "The prompt specifically requests a child using the paint set, which is not present in the image.",
+      "There is a signature in the bottom right corner of the image, violating the 'Must not show' requirement."
+    ],
+    "fix": "Revise the prompt to explicitly state 'a child painting with the paint set' and add 'no signatures' to the 'Must not show' list.",
+    "tokens_in": 560,
+    "tokens_out": 91
+  },
+  "k09": {
+    "verdict": "RETRY",
+    "reasons": [
+      "The illustration does not show a child using the building blocks as requested in 'Must show'."
+    ],
+    "fix": "Revise the prompt to explicitly include a child interacting with the building blocks, for example: 'Storybook scene: A magical Christmas storybook illustration, centered composition. The hero object: a child happily playing with glowing building blocks, placed on snow under a starry night sky. Around it: a small decorated Christmas tree, wrapped presents, twinkling lights, gentle falling snow. Warm, vibrant colors, whimsical children's-book art style. No faces, no text, no letters, no signatures, no logos, no brand names, no other characters.'",
+    "tokens_in": 558,
+    "tokens_out": 148
+  },
+  "k168": {
+    "verdict": "RETRY",
+    "reasons": [
+      "The prompt specifically requests a child using the headphones, which is not present in the image.",
+      "There is a signature in the bottom right corner, violating the 'Must not show' requirement."
+    ],
+    "fix": "Revise the prompt to explicitly state 'a child wearing the headphones, enjoying a Christmas scene'. Also, add 'no signatures' to the 'Must not show' list.",
+    "tokens_in": 562,
+    "tokens_out": 91
+  },
+  "k194": {
+    "verdict": "RETRY",
+    "reasons": [
+      "The prompt requires a child using the gift (toy robot), but the illustration does not show a child."
+    ],
+    "fix": "Revise the prompt to explicitly include a child interacting with the robot, for example: 'Storybook scene: A magical Christmas storybook illustration, centered composition. The hero object: a child happily playing with a toy robot, glowing softly, placed on snow under a starry night sky. Around it: a small decorated Christmas tree, wrapped presents, twinkling lights, gentle falling snow. Warm, vibrant colors, whimsical children's-book art style. No faces, no text, no letters, no signatures, no logos, no brand names, no other characters.'",
+    "tokens_in": 560,
+    "tokens_out": 152
+  },
+  "k10": {
+    "verdict": "RETRY",
+    "reasons": [
+      "The prompt requires a child using the storybook, but the image does not show a child.",
+      "The prompt specifies 'no signatures' but the image contains a signature in the bottom right corner."
+    ],
+    "fix": "Revise the prompt to explicitly state 'a child reading the storybook' and remove the instruction to avoid signatures, or ensure the image generation process does not include a signature.",
+    "tokens_in": 560,
+    "tokens_out": 92
+  },
+  "k141": {
+    "verdict": "RETRY",
+    "reasons": [
+      "The illustration does not show a child using the dollhouse, as required by the 'Must show' criteria."
+    ],
+    "fix": "Revise the prompt to explicitly include a child interacting with the dollhouse. For example: 'Storybook scene: A magical Christmas storybook illustration, centered composition. The hero object: a dollhouse, glowing softly, placed on snow under a starry night sky. A child is happily playing with the dollhouse. Around it: a small decorated Christmas tree, wrapped presents, twinkling lights, gentle falling snow. Warm, vibrant colors, whimsical children's-book art style. No faces, no text, no letters, no signatures, no logos, no brand names, no other characters.'",
+    "tokens_in": 560,
+    "tokens_out": 159
+  },
+  "k89": {
+    "verdict": "RETRY",
+    "reasons": [
+      "The prompt requires a child using the toy cooking set, but the image shows a gnome-like character instead.",
+      "The image contains a signature ('OasTe') which violates the 'Must not show' requirement of no logos or signatures."
+    ],
+    "fix": "Revise the prompt to explicitly state 'a child is playing with the toy cooking set' and add 'no signatures' to the 'Must not show' list.  Consider adding details about the child's appearance (e.g., clothing, hair color) to guide the image generation.",
+    "tokens_in": 562,
+    "tokens_out": 125
+  },
+  "k63": {
+    "verdict": "RETRY",
+    "reasons": [
+      "The prompt specifically requests a child using the xylophone, which is not present in the illustration.",
+      "There is a signature in the bottom right corner, which violates the 'Must not show' requirement of no logos or signatures."
+    ],
+    "fix": "Revise the prompt to explicitly state 'a child playing the toy xylophone' and remove any mention of signatures or logos. For example: 'Storybook scene: A magical Christmas storybook illustration, centered composition. The hero object: a child playing a toy xylophone, glowing softly, placed on snow under a starry night sky. Around it: a small decorated Christmas tree, wrapped presents, twinkling lights, gentle falling snow. Warm, vibrant colors, whimsical children's-book art style. No faces, no text, no letters, no brand names, no characters.'",
+    "tokens_in": 562,
+    "tokens_out": 179
+  },
+  "k02": {
+    "verdict": "RETRY",
+    "reasons": [
+      "The prompt requires a child using the train set, but the illustration does not show a child."
+    ],
+    "fix": "Add 'a child playing with the wooden train set' to the prompt.",
+    "tokens_in": 562,
+    "tokens_out": 52
+  },
+  "k195": {
+    "verdict": "RETRY",
+    "reasons": [
+      "The prompt specifically requests a child using the fishing rod, but the image only shows the fishing rod itself."
+    ],
+    "fix": "Revise the prompt to explicitly state 'a child holding and using a fishing rod' or 'a child fishing with a glowing fishing rod' to ensure the child's presence and interaction with the object.",
+    "tokens_in": 560,
+    "tokens_out": 80
+  },
+  "k169": {
+    "verdict": "RETRY",
+    "reasons": [
+      "The illustration does not show a child using the remote-control car, as required by the 'Must show' criteria."
+    ],
+    "fix": "Revise the prompt to explicitly include a child actively using the remote-control car. For example: 'Storybook scene: A magical Christmas storybook illustration, centered composition. The hero object: a remote-control car being used by a child, glowing softly, placed on snow under a starry night sky...'",
+    "tokens_in": 564,
+    "tokens_out": 104
+  },
+  "k11": {
+    "verdict": "RETRY",
+    "reasons": [
+      "The prompt requires a child using the sled, but the illustration does not show a child."
+    ],
+    "fix": "Revise the prompt to explicitly include a child riding or pulling the sled. For example: 'Storybook scene: A magical Christmas storybook illustration, centered composition. The hero object: a sled, glowing softly, with a child riding it, placed on snow under a starry night sky...'",
+    "tokens_in": 558,
+    "tokens_out": 94
+  },
+  "k142": {
+    "verdict": "RETRY",
+    "reasons": [
+      "The illustration does not show a child using the play tent, as required by the 'Must show' criteria."
+    ],
+    "fix": "Revise the prompt to explicitly include a child interacting with the play tent. For example: 'Storybook scene: A magical Christmas storybook illustration, centered composition. The hero object: a play tent, glowing softly, placed on snow under a starry night sky. A child is happily playing inside the tent. Around it: a small decorated Christmas tree, wrapped presents, twinkling lights, gentle falling snow. Warm, vibrant colors, whimsical children's-book art style. No faces, no text, no letters, no signatures, no logos, no brand names, no characters.'",
+    "tokens_in": 560,
+    "tokens_out": 157
+  },
+  "k116": {
+    "verdict": "RETRY",
+    "reasons": [
+      "The illustration does not show a child using the microscope, as required by the 'Must show' criteria."
+    ],
+    "fix": "Revise the prompt to explicitly include a child interacting with the microscope. For example: 'Storybook scene: A magical Christmas storybook illustration, centered composition. The hero object: a microscope, glowing softly, placed on snow under a starry night sky. A child is looking through the microscope with wonder. Around it: a small decorated Christmas tree, wrapped presents, twinkling lights, gentle falling snow. Warm, vibrant colors, whimsical children's-book art style. No faces, no text, no letters, no signatures, no logos, no brand names, no characters.'",
+    "tokens_in": 558,
+    "tokens_out": 155
+  },
+  "k90": {
+    "verdict": "RETRY",
+    "reasons": [
+      "The prompt specifically requests a child using the karaoke machine, which is not present in the illustration.",
+      "There is a signature in the bottom right corner, which violates the 'Must not show' requirement."
+    ],
+    "fix": "Revise the prompt to explicitly state 'a child happily singing into the karaoke machine' and remove the signature from the image generation process.",
+    "tokens_in": 560,
+    "tokens_out": 85
+  },
+  "k143": {
+    "verdict": "RETRY",
+    "reasons": [
+      "The prompt specifically requests a child using the jigsaw puzzle, but the image does not show a child.",
+      "There is a signature in the bottom right corner, which violates the 'Must not show' requirement of no signatures."
+    ],
+    "fix": "Revise the prompt to explicitly state 'a child is assembling the jigsaw puzzle'. Also, ensure the image generation process avoids adding any signatures or logos.",
+    "tokens_in": 560,
+    "tokens_out": 92
+  },
+  "k117": {
+    "verdict": "RETRY",
+    "reasons": [
+      "The prompt specifically requests a child using the model car kit, which is not present in the image.",
+      "There appears to be a signature in the bottom right corner, violating the 'Must not show' requirement of no signatures."
+    ],
+    "fix": "Revise the prompt to explicitly state 'a child happily assembling the model car kit in a winter scene'. Also, add 'no signatures' to the negative prompts to reinforce that requirement.",
+    "tokens_in": 562,
+    "tokens_out": 100
+  },
+  "k37": {
+    "verdict": "RETRY",
+    "reasons": [
+      "The illustration does not show a child using the telescope, as required by the 'Must show' criteria."
+    ],
+    "fix": "Revise the prompt to explicitly include a child looking through or interacting with the telescope. For example: 'Storybook scene: A magical Christmas storybook illustration, centered composition. The hero object: a telescope, glowing softly, placed on snow under a starry night sky. A child is looking through the telescope, gazing at the stars. Around it: a small decorated Christmas tree, wrapped presents, twinkling lights, gentle falling snow. Warm, vibrant colors, whimsical children's-book art style. No faces, no text, no letters, no signatures, no logos, no brand names, no characters other than the child.'",
+    "tokens_in": 558,
+    "tokens_out": 165
+  },
+  "k170": {
+    "verdict": "RETRY",
+    "reasons": [
+      "The prompt specifically requests a pair of tap shoes, but the illustration shows boots.",
+      "The prompt requires a child using the gift, but no child is present in the illustration."
+    ],
+    "fix": "Revise the prompt to explicitly request boots instead of tap shoes, or regenerate the image with tap shoes. Add 'a child happily tap dancing' to the prompt to fulfill the requirement of showing a child using the gift.",
+    "tokens_in": 564,
+    "tokens_out": 97
+  },
+  "k196": {
+    "verdict": "RETRY",
+    "reasons": [
+      "The prompt requires a child using the train track set, but the image does not show a child."
+    ],
+    "fix": "Revise the prompt to explicitly include a child interacting with the wooden train track set. For example: \"Storybook scene: A magical Christmas storybook illustration, centered composition. The hero object: a wooden train track set, glowing softly, placed on snow under a starry night sky. A child is happily playing with the train set. Around it: a small decorated Christmas tree, wrapped presents, twinkling lights, gentle falling snow. Warm, vibrant colors, whimsical children's-book art style. No faces, no text, no letters, no signatures, no logos, no brand names, no characters.\" ",
+    "tokens_in": 564,
+    "tokens_out": 160
+  },
+  "k64": {
+    "verdict": "RETRY",
+    "reasons": [
+      "The illustration does not show a child using the toy construction crane, as required by the 'Must show' criteria."
+    ],
+    "fix": "Revise the prompt to explicitly include a child interacting with the toy construction crane. For example: 'Storybook scene: A magical Christmas storybook illustration, centered composition. The hero object: a toy construction crane, glowing softly, placed on snow under a starry night sky. A child is happily using the crane to lift a small gift. Around it: a small decorated Christmas tree, wrapped presents, twinkling lights, gentle falling snow. Warm, vibrant colors, whimsical children's-book art style. No faces, no text, no letters, no signatures, no logos, no brand names, no other characters.'",
+    "tokens_in": 562,
+    "tokens_out": 165
+  },
+  "k38": {
+    "verdict": "RETRY",
+    "reasons": [
+      "The prompt specifically requests a child using the glow-in-the-dark star chart, but no child is present in the illustration.",
+      "The illustration shows an open book instead of a star chart."
+    ],
+    "fix": "Revise the prompt to explicitly include a child interacting with a glow-in-the-dark star chart. Replace the book with a star chart. Ensure no lettering or logos are present.",
+    "tokens_in": 574,
+    "tokens_out": 96
+  },
+  "k65": {
+    "verdict": "RETRY",
+    "reasons": [
+      "The prompt specifically requests a pair of *tap* shoes, but the illustration shows boots.",
+      "The prompt requires showing a child using the gift (tap shoes), but no child is present in the illustration."
+    ],
+    "fix": "Revise the prompt to explicitly request boots instead of tap shoes, or regenerate the image with tap shoes. Add 'a child happily tap dancing' to the prompt to fulfill the requirement of showing a child using the gift.",
+    "tokens_in": 564,
+    "tokens_out": 103
+  },
+  "k118": {
+    "verdict": "RETRY",
+    "reasons": [
+      "The prompt specifically requests a child using the sewing kit, but the image does not show a child.",
+      "There is lettering/a signature in the bottom right corner of the image."
+    ],
+    "fix": "Revise the prompt to explicitly state 'a child happily using a sewing kit in a Christmas scene'. Also, add 'no signatures' to the 'Must not show' list.",
+    "tokens_in": 560,
+    "tokens_out": 90
+  },
+  "k91": {
+    "verdict": "RETRY",
+    "reasons": [
+      "The illustration does not show a child using the play tent, as required by the 'Must show' criteria."
+    ],
+    "fix": "Revise the prompt to explicitly include a child interacting with the play tent. For example: 'Storybook scene: A magical Christmas storybook illustration, centered composition. The hero object: a play tent, glowing softly, placed on snow under a starry night sky. A child is happily playing inside the tent. Around it: a small decorated Christmas tree, wrapped presents, twinkling lights, gentle falling snow. Warm, vibrant colors, whimsical children's-book art style. No faces, no text, no letters, no signatures, no logos, no brand names, no other characters.'",
+    "tokens_in": 560,
+    "tokens_out": 158
+  },
+  "k144": {
+    "verdict": "RETRY",
+    "reasons": [
+      "The illustration does not show a child using the binoculars, as required by the 'Must show' criteria."
+    ],
+    "fix": "Revise the prompt to explicitly include a child looking through or holding the binoculars. For example: 'Storybook scene: A magical Christmas storybook illustration, centered composition. The hero object: a child looking through a pair of binoculars, glowing softly, placed on snow under a starry night sky. Around it: a small decorated Christmas tree, wrapped presents, twinkling lights, gentle falling snow. Warm, vibrant colors, whimsical children's-book art style. No faces, no text, no letters, no signatures, no logos, no brand names, no other characters.'",
+    "tokens_in": 562,
+    "tokens_out": 154
+  },
+  "k39": {
+    "verdict": "RETRY",
+    "reasons": [
+      "The prompt requires a child using the train set, but the illustration does not show a child.",
+      "The illustration contains a signature, which the prompt explicitly states must not be shown."
+    ],
+    "fix": "Revise the prompt to explicitly state 'a child is playing with the train set' and add 'no signatures' to the 'must not show' list.",
+    "tokens_in": 560,
+    "tokens_out": 86
+  },
+  "k12": {
+    "verdict": "RETRY",
+    "reasons": [
+      "The illustration does not show a child using the camera as requested in 'Must show'.",
+      "While the prompt requested 'No characters', the illustration has a signature in the bottom right corner."
+    ],
+    "fix": "Revise the prompt to explicitly include a child actively using the camera, for example: 'Storybook scene: A magical Christmas storybook illustration, centered composition. The hero object: a child happily using a camera, glowing softly, placed on snow under a starry night sky. Around it: a small decorated Christmas tree, wrapped presents, twinkling lights, gentle falling snow. Warm, vibrant colors, whimsical children's-book art style. No faces, no text, no letters, no logos, no brand names.' Also, add 'no signatures' to the 'Must not show' list.",
+    "tokens_in": 558,
+    "tokens_out": 176
+  },
+  "k197": {
+    "verdict": "RETRY",
+    "reasons": [
+      "The prompt specifically requests a child using the tea set, but the image does not show a child.",
+      "The image contains a signature, which is listed under 'Must not show'."
+    ],
+    "fix": "Revise the prompt to explicitly state 'a child is playing with the tea set' and add 'no signatures' to the 'Must not show' list.",
+    "tokens_in": 562,
+    "tokens_out": 87
+  },
+  "k171": {
+    "verdict": "RETRY",
+    "reasons": [
+      "The illustration does not show a child using the magic kit, as required by the 'Must show' criteria."
+    ],
+    "fix": "Revise the prompt to explicitly include a child interacting with the magic kit. For example: 'Storybook scene: A magical Christmas storybook illustration, centered composition. A child is happily using a magic kit, which is glowing softly, placed on snow under a starry night sky. Around it: a small decorated Christmas tree, wrapped presents, twinkling lights, gentle falling snow. Warm, vibrant colors, whimsical children's-book art style. No faces, no text, no letters, no signatures, no logos, no brand names, no other characters.'",
+    "tokens_in": 560,
+    "tokens_out": 152
+  },
+  "k13": {
+    "verdict": "RETRY",
+    "reasons": [
+      "The illustration does not show a child using the chess set, as required by the 'Must show' criteria."
+    ],
+    "fix": "Revise the prompt to explicitly include a child interacting with the chess set. For example: 'Storybook scene: A magical Christmas storybook illustration, centered composition. The hero object: a chess set, glowing softly, placed on snow under a starry night sky. A child is shown playing chess. Around it: a small decorated Christmas tree, wrapped presents, twinkling lights, gentle falling snow. Warm, vibrant colors, whimsical children's-book art style. No faces, no text, no letters, no signatures, no logos, no brand names, no other characters.'",
+    "tokens_in": 560,
+    "tokens_out": 156
+  },
+  "k66": {
+    "verdict": "RETRY",
+    "reasons": [
+      "The illustration does not show a child using the dollhouse, as required by the 'Must show' criteria."
+    ],
+    "fix": "Revise the prompt to explicitly include a child interacting with the dollhouse. For example: 'Storybook scene: A magical Christmas storybook illustration, centered composition. The hero object: a dollhouse, glowing softly, placed on snow under a starry night sky. A child is happily playing with the dollhouse. Around it: a small decorated Christmas tree, wrapped presents, twinkling lights, gentle falling snow. Warm, vibrant colors, whimsical children's-book art style. No faces, no text, no letters, no signatures, no logos, no brand names, no other characters.'",
+    "tokens_in": 560,
+    "tokens_out": 159
+  },
+  "k145": {
+    "verdict": "RETRY",
+    "reasons": [
+      "The prompt specifically requests a child using the science experiment kit, but the image does not show a child."
+    ],
+    "fix": "Revise the prompt to explicitly include a child interacting with the science experiment kit. For example: 'Storybook scene: A magical Christmas storybook illustration, centered composition. The hero object: a child happily using a science experiment kit, glowing softly, placed on snow under a starry night sky. Around it: a small decorated Christmas tree, wrapped presents, twinkling lights, gentle falling snow. Warm, vibrant colors, whimsical children's-book art style. No faces, no text, no letters, no signatures, no logos, no brand names, no other characters.'",
+    "tokens_in": 562,
+    "tokens_out": 154
+  },
+  "k40": {
+    "verdict": "RETRY",
+    "reasons": [
+      "The prompt specifically requests a child using the building blocks, which is not present in the image.",
+      "There is a signature in the bottom right corner of the image, violating the 'Must not show' requirement."
+    ],
+    "fix": "Revise the prompt to explicitly state 'a child is building with the blocks' or 'a child's hands are shown building with the blocks'. Also, add 'no signatures' to the 'Must not show' list.",
+    "tokens_in": 564,
+    "tokens_out": 106
+  },
+  "k172": {
+    "verdict": "RETRY",
+    "reasons": [
+      "The prompt specifically requests a child using the art supplies, which is not present in the image.",
+      "There is lettering on the box, violating the 'Must not show' requirement."
+    ],
+    "fix": "Revise the prompt to explicitly state 'a child actively using the art supplies' and reiterate 'no lettering, logos, or text of any kind' to ensure compliance with the 'Must not show' requirement.",
+    "tokens_in": 564,
+    "tokens_out": 96
+  },
+  "k119": {
+    "verdict": "RETRY",
+    "reasons": [
+      "The illustration does not show a child using the toy tool bench, as required by the 'Must show' criteria."
+    ],
+    "fix": "Revise the prompt to explicitly include a child interacting with the toy tool bench. For example: 'Storybook scene: A magical Christmas storybook illustration, centered composition. The hero object: a toy tool bench, glowing softly, placed on snow under a starry night sky. A child is happily using the tool bench, building something. Around it: a small decorated Christmas tree, wrapped presents, twinkling lights, gentle falling snow. Warm, vibrant colors, whimsical children's-book art style. No faces, no text, no letters, no signatures, no logos, no brand names, no other characters.'",
+    "tokens_in": 562,
+    "tokens_out": 164
+  },
+  "k92": {
+    "verdict": "RETRY",
+    "reasons": [
+      "The prompt specifically requests a child using the glow-in-the-dark star chart, but no child is present in the image.",
+      "The image contains a signature, which is explicitly prohibited in the 'Must not show' section of the prompt."
+    ],
+    "fix": "Revise the prompt to explicitly include a child interacting with the star chart. Remove the signature from the image. For example: 'Storybook scene: A magical Christmas storybook illustration, centered composition. The hero object: a glow-in-the-dark star chart, glowing softly, placed on snow under a starry night sky, being used by a child. Around it: a small decorated Christmas tree, wrapped presents, twinkling lights, gentle falling snow. Warm, vibrant colors, whimsical children's-book art style. No faces, no text, no letters, no logos, no brand names, no characters other than the child.'",
+    "tokens_in": 574,
+    "tokens_out": 197
+  },
+  "k198": {
+    "verdict": "RETRY",
+    "reasons": [
+      "The illustration does not show a child using the toy tool bench, as required by the 'Must show' criteria."
+    ],
+    "fix": "Modify the prompt to explicitly include a child interacting with the toy tool bench. For example: 'Storybook scene: A magical Christmas storybook illustration, centered composition. The hero object: a toy tool bench, glowing softly, placed on snow under a starry night sky. A child is happily using the tool bench. Around it: a small decorated Christmas tree, wrapped presents, twinkling lights, gentle falling snow. Warm, vibrant colors, whimsical children's-book art style. No faces, no text, no letters, no signatures, no logos, no brand names, no characters.'",
+    "tokens_in": 562,
+    "tokens_out": 159
+  },
+  "k67": {
+    "verdict": "RETRY",
+    "reasons": [
+      "The prompt specifically requests a child using the chess set, which is not present in the illustration.",
+      "There is a signature in the bottom right corner, violating the 'Must not show' requirement."
+    ],
+    "fix": "Revise the prompt to explicitly include a child interacting with the chess set. Remove the signature from the image generation process.",
+    "tokens_in": 560,
+    "tokens_out": 81
+  },
+  "k173": {
+    "verdict": "RETRY",
+    "reasons": [
+      "The prompt requires a child using the train track set, but the image does not show a child."
+    ],
+    "fix": "Add 'a child playing with the train track set' to the prompt.",
+    "tokens_in": 564,
+    "tokens_out": 53
+  },
+  "k146": {
+    "verdict": "RETRY",
+    "reasons": [
+      "The illustration does not show a child using the gift (the plush unicorn)."
+    ],
+    "fix": "Revise the prompt to explicitly include a child interacting with the unicorn, for example: 'A child happily hugging a plush unicorn under a starry night sky, with a Christmas tree and presents nearby.'",
+    "tokens_in": 560,
+    "tokens_out": 73
+  },
+  "k14": {
+    "verdict": "RETRY",
+    "reasons": [
+      "The illustration does not show a child using the dollhouse, as required by the 'Must show' criteria."
+    ],
+    "fix": "Revise the prompt to explicitly include a child interacting with the dollhouse. For example: 'Storybook scene: A magical Christmas storybook illustration, centered composition. The hero object: a dollhouse, glowing softly, placed on snow under a starry night sky. A child is happily playing with the dollhouse. Around it: a small decorated Christmas tree, wrapped presents, twinkling lights, gentle falling snow. Warm, vibrant colors, whimsical children's-book art style. No faces, no text, no letters, no signatures, no logos, no brand names, no other characters.'",
+    "tokens_in": 560,
+    "tokens_out": 159
+  },
+  "k93": {
+    "verdict": "RETRY",
+    "reasons": [
+      "The prompt specifically requests a child using the toy stable playset, and no child is present in the image."
+    ],
+    "fix": "Add 'a child playing with the toy stable playset' to the prompt.",
+    "tokens_in": 564,
+    "tokens_out": 56
+  },
+  "k41": {
+    "verdict": "RETRY",
+    "reasons": [
+      "The prompt specifically requests a child using the magic kit, and no child is present in the image.",
+      "The hero object is a book, not a magic kit as requested."
+    ],
+    "fix": "Revise the prompt to explicitly state 'a child happily using a magic kit under a starry night sky, with a Christmas tree and presents nearby'. Emphasize the child and the magic kit as the focal points.",
+    "tokens_in": 560,
+    "tokens_out": 96
+  },
+  "k15": {
+    "verdict": "RETRY",
+    "reasons": [
+      "The illustration does not show a child using the bicycle, as required by the 'Must show' criteria."
+    ],
+    "fix": "Revise the prompt to explicitly include a child riding or interacting with the bicycle. For example: 'Storybook scene: A magical Christmas storybook illustration, centered composition. The hero object: a child happily riding a bicycle, glowing softly, placed on snow under a starry night sky...'",
+    "tokens_in": 558,
+    "tokens_out": 96
+  },
+  "k120": {
+    "verdict": "RETRY",
+    "reasons": [
+      "The prompt specifically requests a child using the hula hoop, which is not present in the image."
+    ],
+    "fix": "Revise the prompt to explicitly include a child actively using the hula hoop, for example: 'Storybook scene: A magical Christmas storybook illustration, centered composition. The hero object: a child happily using a glowing hula hoop, placed on snow under a starry night sky. Around it: a small decorated Christmas tree, wrapped presents, twinkling lights, gentle falling snow. Warm, vibrant colors, whimsical children's-book art style. No faces, no text, no letters, no signatures, no logos, no brand names, no other characters.'",
+    "tokens_in": 562,
+    "tokens_out": 151
+  },
+  "k94": {
+    "verdict": "RETRY",
+    "reasons": [
+      "The prompt specifically requests a child using the chess set, which is not present in the illustration.",
+      "There is a signature in the bottom right corner, violating the 'Must not show' requirement."
+    ],
+    "fix": "Revise the prompt to explicitly include a child interacting with the chess set. Remove the signature from the image generation process.",
+    "tokens_in": 560,
+    "tokens_out": 81
+  },
+  "k199": {
+    "verdict": "RETRY",
+    "reasons": [
+      "The illustration does not show a child using the building bricks, as required by the 'Must show' criteria."
+    ],
+    "fix": "Revise the prompt to explicitly include a child interacting with the box of building bricks, for example: 'Storybook scene: A magical Christmas storybook illustration, centered composition. The hero object: a child happily building with a box of glowing building bricks, placed on snow under a starry night sky. Around it: a small decorated Christmas tree, wrapped presents, twinkling lights, gentle falling snow. Warm, vibrant colors, whimsical children's-book art style. No faces, no text, no letters, no signatures, no logos, no brand names, no other characters.'",
+    "tokens_in": 564,
+    "tokens_out": 156
+  },
+  "k121": {
+    "verdict": "RETRY",
+    "reasons": [
+      "The illustration does not show a child using the play tent, as required by the 'Must show' criteria."
+    ],
+    "fix": "Revise the prompt to explicitly include a child interacting with the play tent. For example: 'Storybook scene: A magical Christmas storybook illustration... a child happily playing inside the glowing play tent...'",
+    "tokens_in": 560,
+    "tokens_out": 80
+  },
+  "k68": {
+    "verdict": "RETRY",
+    "reasons": [
+      "The illustration does not show a child using the music box, as required by the 'Must show' criteria."
+    ],
+    "fix": "Revise the prompt to explicitly include a child interacting with the music box. For example: 'Storybook scene: A magical Christmas storybook illustration, centered composition. The hero object: a music box, glowing softly, placed on snow under a starry night sky. A child is shown winding the music box. Around it: a small decorated Christmas tree, wrapped presents, twinkling lights, gentle falling snow. Warm, vibrant colors, whimsical children's-book art style. No faces, no text, no letters, no signatures, no logos, no brand names, no other characters.'",
+    "tokens_in": 560,
+    "tokens_out": 158
+  },
+  "k42": {
+    "verdict": "RETRY",
+    "reasons": [
+      "The prompt requires a child using the ballet slippers, but the illustration only shows the slippers themselves."
+    ],
+    "fix": "Revise the prompt to explicitly request a child wearing or using the ballet slippers. For example: 'Storybook scene: A magical Christmas storybook illustration, centered composition. The hero object: a child wearing a pair of glowing ballet slippers, placed on snow under a starry night sky...'",
+    "tokens_in": 564,
+    "tokens_out": 94
+  },
+  "k200": {
+    "verdict": "RETRY",
+    "reasons": [
+      "The prompt specifically requests a child using the 3D printer, and the image does not show a child."
+    ],
+    "fix": "Revise the prompt to explicitly include a child interacting with the 3D printer. For example: \"Storybook scene: A magical Christmas storybook illustration, centered composition. The hero object: a small 3D printer, glowing softly, placed on snow under a starry night sky. A child is happily using the 3D printer to create a small toy. Around it: a small decorated Christmas tree, wrapped presents, twinkling lights, gentle falling snow. Warm, vibrant colors, whimsical children's-book art style. No faces, no text, no letters, no signatures, no logos, no brand names, no other characters.\" ",
+    "tokens_in": 566,
+    "tokens_out": 170
+  },
+  "k69": {
+    "verdict": "RETRY",
+    "reasons": [
+      "The illustration does not show a child using the building bricks, as required by the 'Must show' criteria."
+    ],
+    "fix": "Revise the prompt to explicitly include a child interacting with the box of building bricks, for example: 'Storybook scene: A magical Christmas storybook illustration, centered composition. The hero object: a child happily playing with a box of building bricks, glowing softly, placed on snow under a starry night sky...'",
+    "tokens_in": 564,
+    "tokens_out": 102
+  },
+  "k95": {
+    "verdict": "PASS",
+    "reasons": [],
+    "fix": "The illustration fulfills all requirements of the prompt. A child is shown using the camping set, and there are no logos or lettering present.",
+    "tokens_in": 562,
+    "tokens_out": 44
+  },
+  "k147": {
+    "verdict": "RETRY",
+    "reasons": [
+      "The illustration does not show a child using the binoculars, as required by the 'Must show' criteria."
+    ],
+    "fix": "Revise the prompt to explicitly include a child looking through or holding the binoculars. For example: 'Storybook scene: A magical Christmas storybook illustration, centered composition. The hero object: a child looking through a pair of binoculars, glowing softly, placed on snow under a starry night sky. Around it: a small decorated Christmas tree, wrapped presents, twinkling lights, gentle falling snow. Warm, vibrant colors, whimsical children's-book art style. No faces, no text, no letters, no signatures, no logos, no brand names, no other characters.'",
+    "tokens_in": 562,
+    "tokens_out": 154
+  },
+  "k174": {
+    "verdict": "RETRY",
+    "reasons": [
+      "The prompt requires a child using the coding robot kit, but the illustration only shows the robot itself."
+    ],
+    "fix": "Revise the prompt to explicitly include a child interacting with the coding robot kit. For example: 'Storybook scene: A magical Christmas storybook illustration, centered composition. The scene shows a child happily using a coding robot kit, glowing softly, placed on snow under a starry night sky. Around it: a small decorated Christmas tree, wrapped presents, twinkling lights, gentle falling snow. Warm, vibrant colors, whimsical children's-book art style. No people other than the child, no faces other than the child's, no text, no letters, no signatures, no logos, no brand names, no characters.'",
+    "tokens_in": 562,
+    "tokens_out": 164
+  },
+  "k16": {
+    "verdict": "RETRY",
+    "reasons": [
+      "The prompt requires a child using the art supplies, but the image shows an open book instead.",
+      "The prompt specifies art supplies as the hero object, but the image focuses on the Christmas tree and presents."
+    ],
+    "fix": "Revise the prompt to explicitly include a child actively using art supplies (e.g., painting, drawing) in the scene, and emphasize the art supplies as the central focus. Remove the book.",
+    "tokens_in": 558,
+    "tokens_out": 99
+  },
+  "k175": {
+    "verdict": "RETRY",
+    "reasons": [
+      "The prompt specifically requests a child using the glow-in-the-dark star chart, but no child is present in the illustration.",
+      "The hero object is a star on top of a tree, not a star chart."
+    ],
+    "fix": "Revise the prompt to explicitly include a child interacting with a glow-in-the-dark star chart.  Ensure the star chart is the focal point and is clearly visible as a chart, not just a star.",
+    "tokens_in": 574,
+    "tokens_out": 107
+  },
+  "k122": {
+    "verdict": "RETRY",
+    "reasons": [
+      "The prompt specifically requests a reading lamp and a child *using* the lamp. The image shows a Christmas tree and an open book, but no lamp and no child.",
+      "The prompt states 'No people, no faces, no characters'. While there are no faces, the illustration includes Christmas trees which could be considered characters."
+    ],
+    "fix": "Revise the prompt to explicitly state 'a child reading a book illuminated by a reading lamp'. Remove the mention of Christmas trees to avoid potential character interpretations.",
+    "tokens_in": 560,
+    "tokens_out": 114
+  },
+  "k17": {
+    "verdict": "RETRY",
+    "reasons": [
+      "The prompt requires a child using the drum, but the illustration does not show a child.",
+      "The illustration contains a signature, which the prompt explicitly states must not be shown."
+    ],
+    "fix": "Revise the prompt to include 'a child playing the drum' and remove 'no characters' to allow for the inclusion of a child. Also, explicitly state 'no signatures' in the prompt.",
+    "tokens_in": 558,
+    "tokens_out": 93
+  },
+  "k148": {
+    "verdict": "RETRY",
+    "reasons": [
+      "The prompt requires a child using the storybooks, but the illustration does not show a child."
+    ],
+    "fix": "Revise the prompt to explicitly include a child interacting with the stack of storybooks, for example: 'Storybook scene: A magical Christmas storybook illustration, centered composition. The hero object: a child reading a stack of storybooks, glowing softly, placed on snow under a starry night sky. Around it: a small decorated Christmas tree, wrapped presents, twinkling lights, gentle falling snow. Warm, vibrant colors, whimsical children's-book art style. No faces, no text, no letters, no signatures, no logos, no brand names, no other characters.'",
+    "tokens_in": 564,
+    "tokens_out": 153
+  },
+  "k96": {
+    "verdict": "RETRY",
+    "reasons": [
+      "The prompt requires a child using the storybooks, but the illustration does not show a child.",
+      "There is a signature in the bottom right corner, which violates the 'Must not show' requirement."
+    ],
+    "fix": "Revise the prompt to explicitly state 'a child reading the stack of storybooks' and add 'no signatures' to the 'Must not show' list.",
+    "tokens_in": 564,
+    "tokens_out": 90
+  },
+  "k03": {
+    "verdict": "RETRY",
+    "reasons": [
+      "The illustration does not show a child using the robot kit, as required by the 'Must show' criteria."
+    ],
+    "fix": "Revise the prompt to explicitly include a child interacting with the robot kit. For example: 'Storybook scene: A magical Christmas storybook illustration, centered composition. A child is happily building/playing with a robot kit, glowing softly, placed on snow under a starry night sky. Around it: a small decorated Christmas tree, wrapped presents, twinkling lights, gentle falling snow. Warm, vibrant colors, whimsical children's-book art style. No faces, no text, no letters, no signatures, no logos, no brand names, no other characters.'",
+    "tokens_in": 560,
+    "tokens_out": 153
+  },
+  "k70": {
+    "verdict": "RETRY",
+    "reasons": [
+      "The prompt specifically requests a child using the glow-in-the-dark star chart, but no child is present in the image.",
+      "The hero object is a star, not a star chart."
+    ],
+    "fix": "Revise the prompt to explicitly include a child interacting with a glow-in-the-dark star chart.  Specify that the star chart should be visible and being used by the child, not just a single star on top of a tree.",
+    "tokens_in": 574,
+    "tokens_out": 107
+  },
+  "k149": {
+    "verdict": "RETRY",
+    "reasons": [
+      "The prompt specifically requests a child using the sewing kit, and the image does not show a child.",
+      "There is lettering/a signature in the bottom right corner of the image."
+    ],
+    "fix": "Revise the prompt to explicitly state 'a child happily using a sewing kit in a Christmas scene' and add 'no signatures' to the 'must not show' list.",
+    "tokens_in": 560,
+    "tokens_out": 89
+  },
+  "k43": {
+    "verdict": "RETRY",
+    "reasons": [
+      "The prompt requests a child using the tiara, but the image shows a tiara on top of an open book.",
+      "The prompt specifies a small decorated Christmas tree, wrapped presents, and twinkling lights *around* the tiara. The image shows a tiara *shaped like* a Christmas tree with presents around it."
+    ],
+    "fix": "Revise the prompt to explicitly state the tiara should be worn by a child.  Also, clarify that the Christmas tree, presents, and lights should be separate objects surrounding the tiara, not part of its design. For example: 'Storybook scene: A magical Christmas storybook illustration, centered composition. The hero object: a sparkly tiara, glowing softly, being worn by a child under a starry night sky. Around the child: a small decorated Christmas tree, wrapped presents, twinkling lights, gentle falling snow. Warm, vibrant colors, whimsical children's-book art style. No faces, no text, no letters, no signatures, no logos, no brand names, no other characters.'",
+    "tokens_in": 562,
+    "tokens_out": 226
+  },
+  "k123": {
+    "verdict": "RETRY",
+    "reasons": [
+      "The prompt requires a child using the roller skates, but the image only shows the skates themselves."
+    ],
+    "fix": "Revise the prompt to explicitly state that a child should be depicted wearing and using the roller skates in the scene. For example: 'Storybook scene: A magical Christmas storybook illustration, centered composition. The hero object: a child joyfully roller skating, wearing glowing roller skates, placed on snow under a starry night sky. Around it: a small decorated Christmas tree, wrapped presents, twinkling lights, gentle falling snow. Warm, vibrant colors, whimsical children's-book art style. No faces, no text, no letters, no signatures, no logos, no brand names, no other characters.'",
+    "tokens_in": 564,
+    "tokens_out": 159
+  },
+  "k176": {
+    "verdict": "RETRY",
+    "reasons": [
+      "The prompt specifically requests a child using the toy rocket, but the image does not show a child."
+    ],
+    "fix": "Add 'a child playing with the toy rocket' to the prompt.  For example: 'Storybook scene: A magical Christmas storybook illustration, centered composition. The hero object: a toy rocket, glowing softly, placed on snow under a starry night sky. Around it: a small decorated Christmas tree, wrapped presents, twinkling lights, gentle falling snow. A child is playing with the toy rocket. Warm, vibrant colors, whimsical children's-book art style. No people, no faces, no text, no letters, no signatures, no logos, no brand names, no characters.'",
+    "tokens_in": 560,
+    "tokens_out": 158
+  },
+  "k18": {
+    "verdict": "RETRY",
+    "reasons": [
+      "The brief requires a child using the puzzle, but no people are allowed. This is a contradiction.",
+      "The hero object is an open book with puzzle-like markings, not a puzzle as specified in the brief."
+    ],
+    "fix": "Revise the prompt to remove the contradiction regarding the child. Specifically, change 'a child using this gift: a puzzle' to 'a puzzle, as if being used by a child' or 'a puzzle with a child's hand reaching for it'. Also, clarify that the hero object should be a traditional puzzle (jigsaw, sliding, etc.) and not a book with puzzle-like markings.",
+    "tokens_in": 558,
+    "tokens_out": 143
+  },
+  "k44": {
+    "verdict": "RETRY",
+    "reasons": [
+      "The illustration does not show a child using the dollhouse, as required by the 'Must show' criteria."
+    ],
+    "fix": "Revise the prompt to explicitly include a child interacting with the dollhouse. For example: 'Storybook scene: A magical Christmas storybook illustration, centered composition. The hero object: a dollhouse, glowing softly, placed on snow under a starry night sky. A child is happily playing with the dollhouse. Around it: a small decorated Christmas tree, wrapped presents, twinkling lights, gentle falling snow. Warm, vibrant colors, whimsical children's-book art style. No faces, no text, no letters, no signatures, no logos, no brand names, no other characters.'",
+    "tokens_in": 560,
+    "tokens_out": 159
+  },
+  "k124": {
+    "verdict": "RETRY",
+    "reasons": [
+      "The prompt specifically requests a child using the board game, which is not present in the illustration.",
+      "There are signatures present in the bottom right corner of the image."
+    ],
+    "fix": "Revise the prompt to explicitly state 'a child playing the board game' and remove any mention of signatures or logos to ensure they are not included in the generated image.",
+    "tokens_in": 560,
+    "tokens_out": 85
+  },
+  "k97": {
+    "verdict": "RETRY",
+    "reasons": [
+      "The illustration does not show a child using the telescope, as required by the 'Must show' criteria."
+    ],
+    "fix": "Revise the prompt to explicitly include a child looking through or interacting with the telescope. For example: 'Storybook scene: A magical Christmas storybook illustration, centered composition. The hero object: a telescope, glowing softly, placed on snow under a starry night sky. A child is looking through the telescope, gazing at the stars. Around it: a small decorated Christmas tree, wrapped presents, twinkling lights, gentle falling snow. Warm, vibrant colors, whimsical children's-book art style. No faces, no text, no letters, no signatures, no logos, no brand names, no characters other than the child.'",
+    "tokens_in": 558,
+    "tokens_out": 165
+  },
+  "k150": {
+    "verdict": "RETRY",
+    "reasons": [
+      "The prompt specifically requests a child using the fishing rod, but the image only shows the fishing rod on the ground."
+    ],
+    "fix": "Revise the prompt to explicitly state 'a child holding and using a fishing rod' or 'a child fishing with a glowing fishing rod' to ensure the child's presence and interaction with the object.",
+    "tokens_in": 560,
+    "tokens_out": 82
+  },
+  "k71": {
+    "verdict": "RETRY",
+    "reasons": [
+      "The prompt requires a child using the art set, but no child is present in the image.",
+      "The central object is an open book, not an art set as requested."
+    ],
+    "fix": "Revise the prompt to explicitly state a child is actively using the art set, and ensure the art set is the focal point of the illustration, not a book. For example: 'Storybook scene: A magical Christmas storybook illustration, centered composition. The hero object: a child happily using a glowing art set, placed on snow under a starry night sky. Around it: a small decorated Christmas tree, wrapped presents, twinkling lights, gentle falling snow. Warm, vibrant colors, whimsical children's-book art style. No faces, no text, no letters, no signatures, no logos, no brand names, no other characters.'",
+    "tokens_in": 560,
+    "tokens_out": 182
+  },
+  "k72": {
+    "verdict": "RETRY",
+    "reasons": [
+      "The prompt specifically requests a child using the sewing kit, but the image does not show a child.",
+      "There is lettering/a signature in the bottom right corner of the image."
+    ],
+    "fix": "Revise the prompt to explicitly state 'a child happily using a sewing kit in a Christmas scene'. Also, add 'no signatures' to the 'Must not show' list.",
+    "tokens_in": 560,
+    "tokens_out": 90
+  },
+  "k177": {
+    "verdict": "RETRY",
+    "reasons": [
+      "The prompt specifically requests a child using the fairy wand, and no child is present in the image."
+    ],
+    "fix": "Revise the prompt to explicitly include a child holding or using the fairy wand. For example: 'Storybook scene: A magical Christmas storybook illustration, centered composition. A child is happily waving a sparkly fairy wand, glowing softly, under a starry night sky. Around them: a small decorated Christmas tree, wrapped presents, twinkling lights, gentle falling snow. Warm, vibrant colors, whimsical children's-book art style. No faces, no text, no letters, no signatures, no logos, no brand names, no other characters.'",
+    "tokens_in": 562,
+    "tokens_out": 147
+  },
+  "k45": {
+    "verdict": "RETRY",
+    "reasons": [
+      "The prompt specifically requests a child using the tiara, but the illustration does not show a child at all.",
+      "The tiara is depicted *as* a Christmas tree, not *on* snow as requested."
+    ],
+    "fix": "Revise the prompt to explicitly state 'a child wearing a sparkly tiara in a Christmas scene with a tree, presents, and snow.'  Also, clarify that the tiara should be worn by the child, not be shaped like a tree.",
+    "tokens_in": 562,
+    "tokens_out": 111
+  },
+  "k98": {
+    "verdict": "RETRY",
+    "reasons": [
+      "The prompt specifically requests a child using the craft kit, which is not present in the image.",
+      "The prompt requests a craft kit as the hero object, but the image features an open book instead."
+    ],
+    "fix": "Revise the prompt to explicitly state 'a child happily using a craft kit in a magical Christmas scene, with a decorated tree, presents, and twinkling lights'. Ensure the craft kit is the focal point and no lettering or logos are present.",
+    "tokens_in": 560,
+    "tokens_out": 106
+  },
+  "k19": {
+    "verdict": "RETRY",
+    "reasons": [
+      "The prompt specifically requests a science kit as the hero object and a child *using* it. The image shows a Christmas tree and presents, but no science kit and no child.",
+      "The prompt states 'No people, no faces, no characters'. While there are no faces, the image contains Christmas trees which could be considered characters."
+    ],
+    "fix": "Revise the prompt to explicitly state 'a child happily experimenting with a science kit in a winter scene'. Emphasize the child's interaction with the kit and remove any ambiguity about the presence of characters (e.g., 'no anthropomorphic objects').",
+    "tokens_in": 560,
+    "tokens_out": 137
+  },
+  "k178": {
+    "verdict": "RETRY",
+    "reasons": [
+      "The prompt specifically requests a child using the building blocks, and this is not present in the image.",
+      "There is a signature in the bottom right corner of the image."
+    ],
+    "fix": "Revise the prompt to explicitly state 'a child is building with the blocks' or 'a child is playing with the blocks'. Add 'no signatures' to the 'Must not show' list.",
+    "tokens_in": 564,
+    "tokens_out": 92
+  },
+  "k20": {
+    "verdict": "RETRY",
+    "reasons": [
+      "The prompt requires a child using the toy kitchen, but the image does not show a child."
+    ],
+    "fix": "Add 'a child playing with the toy kitchen' to the prompt.",
+    "tokens_in": 560,
+    "tokens_out": 51
+  },
+  "k125": {
+    "verdict": "RETRY",
+    "reasons": [
+      "The illustration does not show a child using the play tent, as required by the 'Must show' criteria."
+    ],
+    "fix": "Revise the prompt to explicitly include a child interacting with the play tent. For example: 'Storybook scene: A magical Christmas storybook illustration, centered composition. The hero object: a play tent, glowing softly, placed on snow under a starry night sky. A child is happily playing inside the tent. Around it: a small decorated Christmas tree, wrapped presents, twinkling lights, gentle falling snow. Warm, vibrant colors, whimsical children's-book art style. No faces, no text, no letters, no signatures, no logos, no brand names, no other characters.'",
+    "tokens_in": 560,
+    "tokens_out": 158
+  },
+  "k46": {
+    "verdict": "RETRY",
+    "reasons": [
+      "The prompt specifically requests a child using the art supplies, which is not present in the image.",
+      "The box has lettering on it, violating the 'Must not show' requirement."
+    ],
+    "fix": "Revise the prompt to explicitly state 'a child actively using the art supplies from the box' and remove any mention of text or lettering on the box.  Consider adding 'no writing' to the 'Must not show' list.",
+    "tokens_in": 564,
+    "tokens_out": 101
+  },
+  "k151": {
+    "verdict": "RETRY",
+    "reasons": [
+      "The illustration does not show a child using the handheld game console as requested in 'Must show'."
+    ],
+    "fix": "Revise the prompt to explicitly include a child holding and using the handheld game console. For example: 'Storybook scene: A magical Christmas storybook illustration, centered composition. The hero object: a child happily playing a handheld game console, glowing softly, placed on snow under a starry night sky. Around it: a small decorated Christmas tree, wrapped presents, twinkling lights, gentle falling snow. Warm, vibrant colors, whimsical children's-book art style. No faces, no text, no letters, no signatures, no logos, no brand names, no other characters.'",
+    "tokens_in": 562,
+    "tokens_out": 154
+  },
+  "k99": {
+    "verdict": "RETRY",
+    "reasons": [
+      "The prompt requires a child using the train set, but the illustration does not show any people.",
+      "There is a signature in the bottom right corner, which the prompt explicitly states must not be present."
+    ],
+    "fix": "Revise the prompt to explicitly state 'a child is playing with the train set' and add 'no signatures' to the 'must not show' list. Alternatively, regenerate the image with the original prompt, ensuring a child is visible and the signature is removed.",
+    "tokens_in": 560,
+    "tokens_out": 111
+  },
+  "k126": {
+    "verdict": "RETRY",
+    "reasons": [
+      "The illustration does not show a child using the stack of storybooks, as required by the 'Must show' criteria."
+    ],
+    "fix": "Revise the prompt to explicitly include a child interacting with the stack of storybooks, for example: 'Storybook scene: A magical Christmas storybook illustration, centered composition. The hero object: a child reading a stack of storybooks, glowing softly, placed on snow under a starry night sky...'",
+    "tokens_in": 564,
+    "tokens_out": 102
+  },
+  "k73": {
+    "verdict": "RETRY",
+    "reasons": [
+      "The prompt requests a child using the tiara, but the image shows a tiara on top of an open book.",
+      "The prompt specifies 'around it: a small decorated Christmas tree, wrapped presents, twinkling lights, gentle falling snow'. While presents and snow are present, there is no Christmas tree and twinkling lights are not clearly visible."
+    ],
+    "fix": "Revise the prompt to explicitly state 'a child wearing the sparkly tiara' and 'include a small decorated Christmas tree with twinkling lights'.  Also, ensure the tiara is being worn by the child, not resting on an object.",
+    "tokens_in": 562,
+    "tokens_out": 134
+  },
+  "k152": {
+    "verdict": "RETRY",
+    "reasons": [
+      "The prompt specifically requests a child using the cookbook, but the image shows an open book with a Christmas tree on top instead.",
+      "The prompt states 'no characters' but a signature is visible in the bottom right corner."
+    ],
+    "fix": "Revise the prompt to explicitly state 'a child is holding and looking at the cookbook' and remove the signature from the image generation process.  Consider adding 'no signatures' to the 'Must not show' list.",
+    "tokens_in": 564,
+    "tokens_out": 106
+  },
+  "k179": {
+    "verdict": "RETRY",
+    "reasons": [
+      "The prompt specifically requests 'a child using this gift: a sparkly fairy wand', but the image does not show a child."
+    ],
+    "fix": "Revise the prompt to explicitly include a child holding or using the fairy wand. For example: 'Storybook scene: A magical Christmas storybook illustration, centered composition. A child happily holds a sparkly fairy wand, glowing softly, under a starry night sky. Around them: a small decorated Christmas tree, wrapped presents, twinkling lights, gentle falling snow. Warm, vibrant colors, whimsical children's-book art style. No faces, no text, no letters, no signatures, no logos, no brand names, no other characters.'",
+    "tokens_in": 562,
+    "tokens_out": 151
+  },
+  "k21": {
+    "verdict": "RETRY",
+    "reasons": [
+      "The prompt requires a child *using* the kite, but the illustration only shows a child standing near the kite with the string on the ground. The child is not actively flying the kite."
+    ],
+    "fix": "Revise the prompt to explicitly state the child should be actively flying the kite, holding the string and with the kite clearly airborne. For example: 'Storybook scene: ... a kite being flown by a child...'",
+    "tokens_in": 558,
+    "tokens_out": 100
+  },
+  "k127": {
+    "verdict": "RETRY",
+    "reasons": [
+      "The illustration does not show a child using the guitar as requested in 'Must show'.",
+      "There is a signature in the bottom right corner, violating 'Must not show'."
+    ],
+    "fix": "Revise the prompt to explicitly state 'a child playing the guitar' and add 'no signatures' to the 'Must not show' list.",
+    "tokens_in": 558,
+    "tokens_out": 83
+  },
+  "k153": {
+    "verdict": "RETRY",
+    "reasons": [
+      "The prompt specifically requests a child using the sewing kit, and this is not present in the image.",
+      "There is lettering/a signature in the bottom right corner of the image."
+    ],
+    "fix": "Revise the prompt to explicitly state 'a child happily using the sewing kit to create something festive' and add 'no signatures' to the 'must not show' list.",
+    "tokens_in": 560,
+    "tokens_out": 89
+  },
+  "k74": {
+    "verdict": "RETRY",
+    "reasons": [
+      "The prompt specifically requests a child using the fairy wand, and no child is present in the image."
+    ],
+    "fix": "Revise the prompt to explicitly include a child holding or using the fairy wand. For example: 'Storybook scene: A magical Christmas storybook illustration, centered composition. A child happily holds a sparkly fairy wand, glowing softly, under a starry night sky. Around them: a small decorated Christmas tree, wrapped presents, twinkling lights, gentle falling snow. Warm, vibrant colors, whimsical children's-book art style. No faces, no text, no letters, no signatures, no logos, no brand names, no other characters.'",
+    "tokens_in": 562,
+    "tokens_out": 146
+  },
+  "k100": {
+    "verdict": "RETRY",
+    "reasons": [
+      "The prompt specifically requests a child using the planetarium projector, and this is missing from the illustration.",
+      "There is a logo in the bottom right corner of the image."
+    ],
+    "fix": "Revise the prompt to explicitly state 'a child looking at or interacting with the home planetarium projector'. Also, remove the instruction to avoid logos, or ensure the image generation process adheres to it.",
+    "tokens_in": 564,
+    "tokens_out": 92
+  },
+  "k47": {
+    "verdict": "RETRY",
+    "reasons": [
+      "The illustration does not show a child using the jump rope, as required by the 'Must show' criteria."
+    ],
+    "fix": "Revise the prompt to explicitly include a child actively using the jump rope. For example: 'Storybook scene: A magical Christmas storybook illustration, centered composition. The hero object: a child joyfully jumping rope, glowing softly, placed on snow under a starry night sky. Around it: a small decorated Christmas tree, wrapped presents, twinkling lights, gentle falling snow. Warm, vibrant colors, whimsical children's-book art style. No faces, no text, no letters, no signatures, no logos, no brand names, no other characters.'",
+    "tokens_in": 560,
+    "tokens_out": 152
+  },
+  "k48": {
+    "verdict": "RETRY",
+    "reasons": [
+      "The prompt specifically requests a child using the hula hoop, which is not present in the illustration.",
+      "There is a signature in the bottom right corner, violating the 'Must not show' requirement."
+    ],
+    "fix": "Revise the prompt to explicitly include a child actively using the hula hoop. Remove the signature or instruct the model to avoid adding any signatures or identifying marks.",
+    "tokens_in": 562,
+    "tokens_out": 90
+  },
+  "k22": {
+    "verdict": "RETRY",
+    "reasons": [
+      "The prompt specifically requests a child *using* the diary, but the image only shows the diary itself.",
+      "There is a signature in the bottom right corner, violating the 'Must not show' requirement."
+    ],
+    "fix": "Revise the prompt to explicitly state the child should be actively writing in or interacting with the diary. Add 'no signatures' to the 'Must not show' list. For example: 'Storybook scene... Must show: a child writing in a diary. Must not show: lettering, logos, signatures.'",
+    "tokens_in": 558,
+    "tokens_out": 121
+  },
+  "k101": {
+    "verdict": "RETRY",
+    "reasons": [
+      "The prompt specifically requests a child using the fishing rod, but the image only shows the fishing rod on the ground.",
+      "The prompt requests a starry night sky, but the image shows a blue sky with lights."
+    ],
+    "fix": "Revise the prompt to explicitly state 'a child holding and using a fishing rod under a starry night sky'.  Ensure the child is clearly visible and actively using the rod.",
+    "tokens_in": 560,
+    "tokens_out": 95
+  },
+  "k180": {
+    "verdict": "RETRY",
+    "reasons": [
+      "The prompt requires a child using the art set, but there is no child in the image.",
+      "The hero object is an open book, not an art set as specified."
+    ],
+    "fix": "Revise the prompt to explicitly state a child is actively using the art set.  Emphasize the art set as the central focus, not an open book. For example: 'Storybook scene: A magical Christmas storybook illustration, centered composition. The hero object: a child happily using a glowing art set, placed on snow under a starry night sky. Around it: a small decorated Christmas tree, wrapped presents, twinkling lights, gentle falling snow. Warm, vibrant colors, whimsical children's-book art style. No faces, no text, no letters, no signatures, no logos, no brand names, no other characters.'",
+    "tokens_in": 560,
+    "tokens_out": 182
+  },
+  "k128": {
+    "verdict": "RETRY",
+    "reasons": [
+      "The illustration does not show a child using the guitar as requested in 'Must show'.",
+      "There is a signature in the bottom right corner, violating 'Must not show'."
+    ],
+    "fix": "Revise the prompt to explicitly state 'a child playing the guitar' and add 'no signatures' to the 'Must not show' list.",
+    "tokens_in": 558,
+    "tokens_out": 83
+  },
+  "k154": {
+    "verdict": "RETRY",
+    "reasons": [
+      "The prompt specifically requests a scrapbook, but the image shows an open book instead.",
+      "The prompt requires a child using the scrapbook, but there are no people or characters in the image."
+    ],
+    "fix": "Revise the prompt to explicitly state 'a child happily using a scrapbook' and ensure the generated image features a scrapbook, not an open book.  Emphasize the child's interaction with the scrapbook.",
+    "tokens_in": 558,
+    "tokens_out": 97
+  },
+  "k75": {
+    "verdict": "RETRY",
+    "reasons": [
+      "The prompt requires a child using the fishing rod, but the image only shows the fishing rod on the ground."
+    ],
+    "fix": "Revise the prompt to explicitly state that a child should be depicted holding and using the fishing rod. For example: 'Storybook scene: A magical Christmas storybook illustration, centered composition. The hero object: a child happily using a fishing rod, glowing softly, placed on snow under a starry night sky. Around it: a small decorated Christmas tree, wrapped presents, twinkling lights, gentle falling snow. Warm, vibrant colors, whimsical children's-book art style. No faces, no text, no letters, no signatures, no logos, no brand names, no other characters.'",
+    "tokens_in": 560,
+    "tokens_out": 158
+  },
+  "k181": {
+    "verdict": "RETRY",
+    "reasons": [
+      "The illustration does not show a child using the mini trampoline, as required by the 'Must show' criteria."
+    ],
+    "fix": "Revise the prompt to explicitly include a child actively using the mini trampoline. For example: 'Storybook scene: A magical Christmas storybook illustration... a child joyfully bouncing on the mini trampoline...'",
+    "tokens_in": 560,
+    "tokens_out": 80
+  },
+  "k155": {
+    "verdict": "RETRY",
+    "reasons": [
+      "The prompt specifically requests a child using the xylophone, which is not present in the image.",
+      "There is a signature in the bottom right corner, violating the 'Must not show' requirement."
+    ],
+    "fix": "Revise the prompt to explicitly state 'a child playing the toy xylophone' and add 'no signatures' to the 'Must not show' list.",
+    "tokens_in": 562,
+    "tokens_out": 88
+  },
+  "k49": {
+    "verdict": "RETRY",
+    "reasons": [
+      "The prompt requires a child using the train track set, but the image does not show a child."
+    ],
+    "fix": "Revise the prompt to explicitly include a child interacting with the train track set. For example: 'Storybook scene: A magical Christmas storybook illustration, centered composition. The hero object: a wooden train track set, glowing softly, placed on snow under a starry night sky. A child is happily playing with the train, making it go around the track. Around it: a small decorated Christmas tree, wrapped presents, twinkling lights, gentle falling snow. Warm, vibrant colors, whimsical children's-book art style. No faces, no text, no letters, no signatures, no logos, no brand names, no characters.'",
+    "tokens_in": 564,
+    "tokens_out": 165
+  },
+  "k102": {
+    "verdict": "RETRY",
+    "reasons": [
+      "The illustration does not show a child using the train track set, as required by the 'Must show' criteria."
+    ],
+    "fix": "Revise the prompt to explicitly include a child interacting with the wooden train track set. For example: 'Storybook scene: A magical Christmas storybook illustration, centered composition. The hero object: a wooden train track set, glowing softly, placed on snow under a starry night sky. A child is happily playing with the train set. Around it: a small decorated Christmas tree, wrapped presents, twinkling lights, gentle falling snow. Warm, vibrant colors, whimsical children's-book art style. No faces, no text, no letters, no signatures, no logos, no brand names, no other characters.'",
+    "tokens_in": 564,
+    "tokens_out": 164
+  }
+}
