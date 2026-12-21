@@ -20,3 +20,4 @@ serving_dir
 .venv/
 runs/
 out/
+public.pem
