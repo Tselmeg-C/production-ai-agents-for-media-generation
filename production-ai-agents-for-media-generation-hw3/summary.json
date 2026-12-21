@@ -1,16 +1,53 @@
 {
   "records": 200,
-  "completed_records": null,
-  "outcome": "",
+  "completed_records": 200,
+  "outcome": "All 200 illustrations drawn in 8 groups of 25 on preemptible H100 Spot Jobs, one at a time. Group 03 was interrupted (cancelled after 6 listed pictures, 13 saved) and its 12 remaining orders were drawn by a replacement Job. No budget, deadline or pass-rate limit stopped the run. The judge review is NOT done: the Token Factory key in Homework 2 .env returned 401, so accepted_illustrations and reviewed_illustrations are null. Group 02's cancel came too late: it finished all 25 pictures and was counted as complete. A mistaken zero-order resume (cancelled) and a too-large resume for group 02 were also submitted; they add to cost and to peak concurrency.",
   "job_ids": [
-    "aijob-e00zcr49erxnfgshgx"
+    "aijob-e00zcr49erxnfgshgx",
+    "aijob-e00phecer0zfv5b5q9",
+    "aijob-e00gvm604xp48qaggn",
+    "aijob-e00er754feqvw3npsc",
+    "aijob-e00xvrermqvca2btmw",
+    "aijob-e00he2qk8vy2sh2ty9",
+    "aijob-e00h3rstw10wcj7v4c",
+    "aijob-e00c1dfw39220aktv2",
+    "aijob-e00fb7gxgczksngybx",
+    "aijob-e00hcyzdsx7074x7qg",
+    "aijob-e00asn9m4j1anz583n"
   ],
-  "peak_parallel_jobs": null,
-  "actual_wall_min": null,
-  "total_cost_usd": null,
+  "peak_parallel_jobs": 2,
+  "actual_wall_min": 82.4,
+  "total_cost_usd": 0.97,
   "accepted_illustrations": null,
   "reviewed_illustrations": null,
-  "completed_before_interruption": [],
-  "generated_on_resume": [],
-  "regenerated_count": null
+  "completed_before_interruption": [
+    "k51",
+    "k52",
+    "k53",
+    "k54",
+    "k55",
+    "k56",
+    "k57",
+    "k58",
+    "k59",
+    "k60",
+    "k61",
+    "k62",
+    "k63"
+  ],
+  "generated_on_resume": [
+    "k64",
+    "k65",
+    "k66",
+    "k67",
+    "k68",
+    "k69",
+    "k70",
+    "k71",
+    "k72",
+    "k73",
+    "k74",
+    "k75"
+  ],
+  "regenerated_count": 0
 }
