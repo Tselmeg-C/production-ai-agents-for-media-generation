@@ -14,8 +14,12 @@ dependencies = [
     "boto3>=1.35,<2",
     "pydantic-ai-slim[openai,mcp]>=2.70,<3",
     "mcp>=2,<3",
+<<<<<<< Updated upstream
     "python-dotenv>=1.2.4",
     "nebius-serverless>=0.2.1,<0.3",
+=======
+    "pymupdf>=2.2",
+>>>>>>> Stashed changes
 ]
 
 [project.optional-dependencies]
@@ -55,3 +59,8 @@ src = [".", "01-consistent-media-generation-on-serverless-gpus/code", "02-multi-
 [tool.ruff.lint]
 select = ["E", "W", "F", "I", "B", "C4", "UP"]
 ignore = ["E501", "B008"]
+
+[dependency-groups]
+dev = [
+    "ipykernel>=7.4.0",
+]

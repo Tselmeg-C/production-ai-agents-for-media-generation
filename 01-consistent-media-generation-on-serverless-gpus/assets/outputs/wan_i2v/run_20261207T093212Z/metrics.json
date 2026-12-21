@@ -1,0 +1,131 @@
+{
+  "model": "Wan-AI/Wan2.2-I2V-A14B-Diffusers",
+  "route": "POST /v1/videos/sync",
+  "gpu": "H100",
+  "source": "page_1_image_1.png",
+  "settings": {
+    "width": 544,
+    "height": 768,
+    "num_frames": 49,
+    "fps": 16,
+    "num_inference_steps": 40,
+    "guidance_scale": 5.0
+  },
+  "negative_prompt": "blurry, flickering, distorted, deformed animals, changing text, extra letters, photorealistic, 3d render, sudden scene changes, low quality",
+  "ready_wait_s": 0.12361220200000389,
+  "ready_at": "2026-12-07T09:32:10.969419+00:00",
+  "started_at": "2026-12-07T09:32:12.413618+00:00",
+  "latency_s": [
+    116.23,
+    116.06,
+    116.05,
+    116.12,
+    116.04,
+    116.1,
+    116.0,
+    116.05,
+    116.09,
+    116.03
+  ],
+  "assets": [
+    {
+      "file": "asset_01.mp4",
+      "bytes": 4086097,
+      "sha256": "edfed57d2d07aa7cddd148f056293366327015e8d10edfe4ad98725fa0c691b6",
+      "prompt": "The swirls in the tree canopy slowly ripple and breathe like leaves in a gentle breeze. Hand-painted watercolor and ink artwork, swirling colorful tree canopy, light blue sky, the words 'Leben ist BUNT' stay unchanged. Preserve the painting style, colors and composition. Static camera or a very slow push-in.",
+      "seed": 43,
+      "latency_s": 116.23
+    },
+    {
+      "file": "asset_02.mp4",
+      "bytes": 3332537,
+      "sha256": "a69728403710ba70dc2bfa244a4ed7d3b26d12a66c08ab800895d9796cd65b74",
+      "prompt": "The wooden swing sways gently back and forth on its two ropes. Hand-painted watercolor and ink artwork, swirling colorful tree canopy, light blue sky, the words 'Leben ist BUNT' stay unchanged. Preserve the painting style, colors and composition. Static camera or a very slow push-in.",
+      "seed": 44,
+      "latency_s": 116.06
+    },
+    {
+      "file": "asset_03.mp4",
+      "bytes": 3278372,
+      "sha256": "cc36c6163aa8285b0c3e67228afec7406c0fab7c9f54b880538429a9302bc1fa",
+      "prompt": "The black snake slowly winds its way down the swing rope. Hand-painted watercolor and ink artwork, swirling colorful tree canopy, light blue sky, the words 'Leben ist BUNT' stay unchanged. Preserve the painting style, colors and composition. Static camera or a very slow push-in.",
+      "seed": 45,
+      "latency_s": 116.05
+    },
+    {
+      "file": "asset_04.mp4",
+      "bytes": 3423272,
+      "sha256": "60238dc8a83af0922510a616c58097982e70e1ce6cf5a8329bdb5c811fc50108",
+      "prompt": "The two black birds on the trunk flutter their wings and hop. Hand-painted watercolor and ink artwork, swirling colorful tree canopy, light blue sky, the words 'Leben ist BUNT' stay unchanged. Preserve the painting style, colors and composition. Static camera or a very slow push-in.",
+      "seed": 46,
+      "latency_s": 116.12
+    },
+    {
+      "file": "asset_05.mp4",
+      "bytes": 3385957,
+      "sha256": "53adeebd3cba8bc5dce93520670ef11003bb735919936ca0c6eed289242e0d20",
+      "prompt": "The small black deer at the bottom walks a few steps to the right and lifts its head. Hand-painted watercolor and ink artwork, swirling colorful tree canopy, light blue sky, the words 'Leben ist BUNT' stay unchanged. Preserve the painting style, colors and composition. Static camera or a very slow push-in.",
+      "seed": 47,
+      "latency_s": 116.04
+    },
+    {
+      "file": "asset_06.mp4",
+      "bytes": 3187927,
+      "sha256": "25b5b11f7281523923d6b685ea86b45800656a8a8792ba64831e275f17c0e935",
+      "prompt": "Soft sparkles twinkle around the letters, the golden diamond shapes shimmer. Hand-painted watercolor and ink artwork, swirling colorful tree canopy, light blue sky, the words 'Leben ist BUNT' stay unchanged. Preserve the painting style, colors and composition. Static camera or a very slow push-in.",
+      "seed": 48,
+      "latency_s": 116.1
+    },
+    {
+      "file": "asset_07.mp4",
+      "bytes": 3181176,
+      "sha256": "ad1e483610b522f19d3ee999c643e622b7cba62270fc7286ce796ceb88cd8a78",
+      "prompt": "A light wind moves through the whole scene, the swing drifts and the canopy shimmers. Hand-painted watercolor and ink artwork, swirling colorful tree canopy, light blue sky, the words 'Leben ist BUNT' stay unchanged. Preserve the painting style, colors and composition. Static camera or a very slow push-in.",
+      "seed": 49,
+      "latency_s": 116.0
+    },
+    {
+      "file": "asset_08.mp4",
+      "bytes": 3374934,
+      "sha256": "c916db2591c1db0f9a744cda93c2a5742224fdf91b030fa9a5586cc59c2251a0",
+      "prompt": "The deer looks up at the swing while the swing slowly swings toward it. Hand-painted watercolor and ink artwork, swirling colorful tree canopy, light blue sky, the words 'Leben ist BUNT' stay unchanged. Preserve the painting style, colors and composition. Static camera or a very slow push-in.",
+      "seed": 50,
+      "latency_s": 116.05
+    },
+    {
+      "file": "asset_09.mp4",
+      "bytes": 3719845,
+      "sha256": "7fa88403130d9b2466c3ffd6f9bb701e06a52e7fd30f787791c63188dd21d924",
+      "prompt": "The swirling patterns in the canopy slowly rotate, like a living kaleidoscope. Hand-painted watercolor and ink artwork, swirling colorful tree canopy, light blue sky, the words 'Leben ist BUNT' stay unchanged. Preserve the painting style, colors and composition. Static camera or a very slow push-in.",
+      "seed": 51,
+      "latency_s": 116.09
+    },
+    {
+      "file": "asset_10.mp4",
+      "bytes": 3155192,
+      "sha256": "9c0e4754b26cad97e768e6096173c9d2c15557dc902af3b53cbaa42bd14f01d1",
+      "prompt": "Calm evening mood: the sky slowly warms in color while the swing rocks softly. Hand-painted watercolor and ink artwork, swirling colorful tree canopy, light blue sky, the words 'Leben ist BUNT' stay unchanged. Preserve the painting style, colors and composition. Static camera or a very slow push-in.",
+      "seed": 52,
+      "latency_s": 116.03
+    }
+  ],
+  "finished_at": "2026-12-07T09:51:33.259162+00:00",
+  "startup_s": 157.7,
+  "startup_from": "lesson 05's H100 measurement",
+  "load_s": 0.12361220200000389,
+  "load_from": "wait measured in step 2 (lower bound)",
+  "median_s": 116.055,
+  "price_usd_per_hour": 0.87,
+  "price_from": "spot API, 2026-12-07T09:47:29.362066Z",
+  "cost": {
+    "marginal_compute_usd": 0.028046625000000002,
+    "fixed_run_usd": 0.03814070628215,
+    "projected_compute_usd_per_asset": {
+      "1": 0.06618733128215,
+      "10": 0.031860695628215,
+      "100": 0.028428032062821504,
+      "1000": 0.028084765706282152
+    },
+    "breakeven_assets": null
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "Q1 idea": "I animated my own watercolor painting 'Leben ist BUNT' (life is colorful): a swirling, colorful tree with a swing, a snake, birds and a small deer. I wanted to see whether an image-to-video model can bring a hand-made picture to life while keeping its painted style, and it's a theme I can reuse for a storybook in Homework 3.",
+  "Q2 model": "Wan-AI/Wan2.2-I2V-A14B-Diffusers",
+  "Q3 modality": "Video",
+  "Q4 how": "Endpoint",
+  "Q5 GPU": "H100",
+  "Q6 median generation time per asset (s)": 116.1,
+  "Q7 projected cost per asset at N=1000 (USD)": 0.0281
+}
