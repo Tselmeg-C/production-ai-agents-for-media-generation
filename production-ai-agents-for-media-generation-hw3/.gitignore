@@ -1,3 +1,5 @@
 # Credentials: never commit
 *.pem
 private.pem
+pictures/
+run-stdout.txt

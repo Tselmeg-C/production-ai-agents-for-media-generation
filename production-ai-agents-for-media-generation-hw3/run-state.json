@@ -1,0 +1,55 @@
+{
+  "jobs": {
+    "group-01": "aijob-e00zcr49erxnfgshgx",
+    "group-02": "aijob-e00phecer0zfv5b5q9",
+    "group-03-interrupted": "aijob-e00xvrermqvca2btmw",
+    "group-03-resume": "aijob-e00he2qk8vy2sh2ty9"
+  },
+  "stage": {
+    "interrupted_job": "aijob-e00xvrermqvca2btmw",
+    "cancel_requested_at": "2026-12-21T11:52:39.987835+00:00",
+    "interrupted_final": "CANCELLED",
+    "saved": [
+      "k51",
+      "k52",
+      "k53",
+      "k54",
+      "k55",
+      "k56",
+      "k57",
+      "k58",
+      "k59",
+      "k60",
+      "k61",
+      "k62",
+      "k63"
+    ],
+    "incomplete": [],
+    "resume_rows": 12,
+    "resume_job": "aijob-e00he2qk8vy2sh2ty9",
+    "resume_final": "COMPLETED",
+    "drawn": [
+      "k64",
+      "k65",
+      "k66",
+      "k67",
+      "k68",
+      "k69",
+      "k70",
+      "k71",
+      "k72",
+      "k73",
+      "k74",
+      "k75"
+    ],
+    "redrawn": [],
+    "fingerprints_changed": []
+  },
+  "extra_jobs": [
+    "aijob-e00er754feqvw3npsc"
+  ],
+  "notes": [
+    "group-02 Job aijob-e00phecer0zfv5b5q9 was cancelled at 11:38:34 after all 25 pictures were drawn; counted as a complete group.",
+    "first cancel attempt at group-02 came too late (poll fetched every picture each loop); interruption redone on group-03 with a light poll."
+  ]
+}
