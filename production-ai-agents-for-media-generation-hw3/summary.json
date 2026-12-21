@@ -1,0 +1,14 @@
+{
+  "records": 200,
+  "completed_records": null,
+  "outcome": "",
+  "job_ids": [],
+  "peak_parallel_jobs": null,
+  "actual_wall_min": null,
+  "total_cost_usd": null,
+  "accepted_illustrations": null,
+  "reviewed_illustrations": null,
+  "completed_before_interruption": [],
+  "generated_on_resume": [],
+  "regenerated_count": null
+}
